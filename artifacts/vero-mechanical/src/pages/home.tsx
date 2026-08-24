@@ -1,0 +1,25 @@
+import { Navbar } from "@/components/navbar";
+import { Hero } from "@/components/hero";
+import { Services } from "@/components/services";
+import { EmergencyBanner } from "@/components/emergency-banner";
+import { WhyChooseUs } from "@/components/why-choose-us";
+import { Testimonials } from "@/components/testimonials";
+import { Footer } from "@/components/footer";
+import { CTASection } from "@/components/cta-section";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-background font-sans selection:bg-secondary selection:text-primary">
+      <Navbar />
+      <main>
+        <Hero />
+        <Services />
+        <EmergencyBanner />
+        <WhyChooseUs />
+        <Testimonials />
+        <CTASection />
+      </main>
+      <Footer />
+    </div>
+  );
+}

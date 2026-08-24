@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Vero Mechanical"
+description = "A modern, conversion-focused website for Vero Mechanical, a family-owned Calgary HVAC company. It highlights heating, air conditioning, hot water, air quality, 24/7 service, and easy free-quote contact paths."
+version = "1.0.0"
+id = "artifacts/vero-mechanical"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21839
+
+[services.development]
+run = "pnpm --filter @workspace/vero-mechanical run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/vero-mechanical", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/vero-mechanical/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21839"
+BASE_PATH = "/"
