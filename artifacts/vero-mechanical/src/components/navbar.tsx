@@ -23,11 +23,11 @@ export function Navbar() {
       }`}
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
-        <Link href="/" className="flex items-center">
+        <Link href="/" aria-label="Vero Mechanical home" className="flex shrink-0 items-center">
           <img 
             src="https://veromechanical.ca/wp-content/themes/veromechanical/images/logo.png" 
             alt="Vero Mechanical Logo" 
-            className="h-10 md:h-12 object-contain"
+            className="h-11 w-auto object-contain md:h-14"
           />
         </Link>
 
