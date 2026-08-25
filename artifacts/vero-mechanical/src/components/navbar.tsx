@@ -74,7 +74,7 @@ export function Navbar() {
                      <a href="/service/air-quality" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Indoor air quality</a>
                      <a href="/service/air-quality/housing-ventilation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Housing ventilation</a>
                      <a href="/service/commercial-hvac" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Commercial HVAC</a>
-                     <a href="#contact" onClick={() => setServicesOpen(false)} className="mt-3 block border-t border-border pt-3 text-sm font-bold text-destructive hover:text-primary">Need help now? Contact us →</a>
+                  <a href="/contact" onClick={() => setServicesOpen(false)} className="mt-3 block border-t border-border pt-3 text-sm font-bold text-destructive hover:text-primary">Need help now? Contact us →</a>
                    </div>
                  </div>
                </div>
@@ -84,6 +84,7 @@ export function Navbar() {
            <a href="/service/commercial-hvac" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
           <a href="#reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
            <a href="/blog" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Blog</a>
+           <a href="/contact" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Contact</a>
         </nav>
 
         <div className="hidden lg:flex items-center gap-6">
@@ -93,9 +94,9 @@ export function Navbar() {
             </div>
             (403) 828-4420
           </a>
-          <Button variant="secondary" className="font-bold shadow-lg shadow-secondary/20 rounded-full px-8">
-            Get a Free Quote
-          </Button>
+           <Button variant="secondary" className="font-bold shadow-lg shadow-secondary/20 rounded-full px-8" asChild>
+             <a href="/contact">Get a Free Quote</a>
+           </Button>
         </div>
 
         {/* Mobile Toggle */}
@@ -127,7 +128,7 @@ export function Navbar() {
                  <a href="/service/air-quality" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Air quality</a>
                  <a href="/service/commercial-hvac" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Commercial HVAC</a>
                  <a href="/service/air-quality/housing-ventilation" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Ventilation</a>
-                 <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-destructive">Contact us →</a>
+                  <a href="/contact" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-destructive">Contact us →</a>
                </div>
              )}
            </div>
@@ -135,15 +136,16 @@ export function Navbar() {
           <a href="#commercial" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Commercial</a>
           <a href="#reviews" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Reviews</a>
            <a href="/blog" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Blog</a>
+           <a href="/contact" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Contact</a>
           
           <div className="flex flex-col gap-3 mt-4 p-4">
             <a href="tel:+14038284420" className="flex items-center justify-center gap-2 text-primary font-bold text-lg">
               <Phone className="w-5 h-5" />
               (403) 828-4420
             </a>
-            <Button variant="secondary" className="w-full font-bold shadow-lg mt-2">
-              Get a Free Quote
-            </Button>
+             <Button variant="secondary" className="w-full font-bold shadow-lg mt-2" asChild>
+               <a href="/contact">Get a Free Quote</a>
+             </Button>
           </div>
         </div>
       )}

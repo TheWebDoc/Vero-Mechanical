@@ -66,7 +66,7 @@ export default function Blog() {
                     </div>
                     <h3 className="mt-5 text-xl font-bold leading-snug text-foreground">{post.title}</h3>
                     <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{post.excerpt}</p>
-                    <a href="#contact" className="mt-6 inline-flex items-center text-sm font-bold text-primary transition-colors group-hover:text-destructive">Read article <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" /></a>
+                    <a href="/contact" className="mt-6 inline-flex items-center text-sm font-bold text-primary transition-colors group-hover:text-destructive">Read article <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" /></a>
                   </div>
                 </article>
               ))}

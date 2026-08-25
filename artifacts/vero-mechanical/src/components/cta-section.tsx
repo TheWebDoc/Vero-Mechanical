@@ -20,12 +20,11 @@ export function CTASection() {
             </p>
             
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
-              <Button size="lg" className="h-14 px-8 text-lg font-bold w-full sm:w-auto shadow-lg shadow-primary/20">
-                Book a Consultation
-                <ArrowRight className="ml-2 w-5 h-5" />
+              <Button size="lg" className="h-14 px-8 text-lg font-bold w-full sm:w-auto shadow-lg shadow-primary/20" asChild>
+                <a href="/contact">Book a Consultation <ArrowRight className="ml-2 w-5 h-5" /></a>
               </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-bold w-full sm:w-auto">
-                Call (403) 828-4420
+              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-bold w-full sm:w-auto" asChild>
+                <a href="tel:+14038284420">Call (403) 828-4420</a>
               </Button>
             </div>
           </div>
