@@ -84,11 +84,11 @@ export function Navbar() {
            <a href="/service/commercial-hvac" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
           <a href="#reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
            <a href="/blog" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Blog</a>
-           <a href="/contact" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Contact</a>
+            <a href="/contact" className="mr-4 whitespace-nowrap text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Contact</a>
         </nav>
 
-        <div className="hidden lg:flex items-center gap-6">
-          <a href="tel:+14038284420" className="flex items-center gap-2 text-primary font-bold hover:text-secondary transition-colors group">
+         <div className="hidden lg:flex items-center gap-8">
+           <a href="tel:+14038284420" className="flex items-center gap-2 whitespace-nowrap text-primary font-bold hover:text-secondary transition-colors group">
             <div className="bg-primary/10 p-2 rounded-full group-hover:bg-secondary/20 transition-colors">
               <Phone className="w-4 h-4" />
             </div>
