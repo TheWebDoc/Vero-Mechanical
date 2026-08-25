@@ -5,6 +5,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import Home from '@/pages/home';
 import { ServicePage } from '@/pages/service-page';
+import Blog from '@/pages/blog';
+import Contact from '@/pages/contact';
 import NotFound from '@/pages/not-found';
 import {
   Route,
@@ -22,6 +24,8 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/service/:category/:subservice" component={ServicePage} />
         <Route path="/service/:category" component={ServicePage} />
+        <Route path="/blog" component={Blog} />
+        <Route path="/contact" component={Contact} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>

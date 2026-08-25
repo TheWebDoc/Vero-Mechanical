@@ -1,0 +1,82 @@
+import { useState } from "react";
+import { CheckCircle2, Mail, MapPin, Phone, Send } from "lucide-react";
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+
+export default function Contact() {
+  const [submitted, setSubmitted] = useState(false);
+
+  return (
+    <div className="min-h-screen bg-background font-sans">
+      <Navbar />
+      <main>
+        <section className="relative overflow-hidden bg-primary pb-20 pt-40 text-white md:pb-28">
+          <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-secondary/20 blur-3xl" />
+          <div className="container relative mx-auto px-4 md:px-6">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-secondary">Contact Vero Mechanical</p>
+            <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl">Let’s get your comfort back on track.</h1>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">Tell us what is happening and our team will help you find the right next step for your home or business.</p>
+          </div>
+        </section>
+
+        <section className="py-20 md:py-28">
+          <div className="container mx-auto grid gap-12 px-4 md:px-6 lg:grid-cols-[1fr_440px]">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-destructive">We’re here to help</p>
+              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-5xl">Talk to the Vero team.</h2>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">Whether you need an urgent repair, a seasonal tune-up, or a quote for new equipment, reach out directly. We keep the process clear, practical, and pressure-free.</p>
+              <div className="mt-10 space-y-6">
+                <a href="tel:+14038284420" className="flex items-start gap-4 text-foreground hover:text-primary">
+                  <span className="rounded-xl bg-secondary p-3 text-primary"><Phone className="h-5 w-5" /></span>
+                  <span><strong className="block text-lg">(+1) 403 828 4420</strong><small className="text-muted-foreground">Call us anytime for 24/7 service</small></span>
+                </a>
+                <a href="mailto:Alvaro.hvacservices@gmail.com" className="flex items-start gap-4 text-foreground hover:text-primary">
+                  <span className="rounded-xl bg-secondary p-3 text-primary"><Mail className="h-5 w-5" /></span>
+                  <span><strong className="block break-all text-lg">Alvaro.hvacservices@gmail.com</strong><small className="text-muted-foreground">Email the Vero Mechanical team</small></span>
+                </a>
+                <div className="flex items-start gap-4 text-foreground">
+                  <span className="rounded-xl bg-secondary p-3 text-primary"><MapPin className="h-5 w-5" /></span>
+                  <span><strong className="block text-lg">4409 Valiant Drive NW</strong><small className="text-muted-foreground">Calgary, AB, Canada</small></span>
+                </div>
+              </div>
+              <div className="mt-12 rounded-2xl border-l-4 border-secondary bg-muted/60 p-6">
+                <p className="font-bold text-foreground">Emergency heating or cooling issue?</p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Call us directly for the fastest response. We are available 24/7 across Calgary and the surrounding area.</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-border bg-white p-6 shadow-xl md:p-8">
+              {submitted ? (
+                <div className="py-10 text-center">
+                  <CheckCircle2 className="mx-auto h-12 w-12 text-green-600" />
+                  <h3 className="mt-5 text-2xl font-bold text-foreground">Thanks for reaching out.</h3>
+                  <p className="mt-3 text-muted-foreground">Your request has been noted. A Vero team member will be in touch shortly.</p>
+                  <button type="button" onClick={() => setSubmitted(false)} className="mt-6 text-sm font-bold text-primary underline underline-offset-4">Send another message</button>
+                </div>
+              ) : (
+                <>
+                  <h2 className="text-2xl font-bold text-foreground">Send us a message</h2>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Complete the form and we’ll follow up with a clear next step.</p>
+                  <form onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }} className="mt-7 space-y-4">
+                    <input required name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    <input required type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    <input type="email" name="email" placeholder="Email address" aria-label="Email address" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    <select required name="service" defaultValue="" aria-label="Service needed" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm text-slate-500 outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40">
+                      <option value="" disabled>What can we help with?</option>
+                      <option>Heating and furnace</option><option>Air conditioning</option><option>Hot water</option><option>Indoor air quality</option><option>Commercial HVAC</option><option>Emergency service</option>
+                    </select>
+                    <textarea required name="message" placeholder="Tell us a little about what you need..." aria-label="Tell us a little about what you need" rows={5} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    <Button type="submit" size="lg" className="h-12 w-full rounded-xl font-bold">Send message <Send className="ml-2 h-4 w-4" /></Button>
+                  </form>
+                </>
+              )}
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  );
+}

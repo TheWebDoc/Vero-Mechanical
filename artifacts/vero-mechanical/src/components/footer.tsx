@@ -26,12 +26,12 @@ export function Footer() {
           <div>
             <h4 className="font-bold text-foreground text-lg mb-6">Services</h4>
             <ul className="space-y-3 text-muted-foreground">
-              <li><a href="#" className="hover:text-primary transition-colors">Heating Installation</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Air Conditioning</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Water Heaters</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Indoor Air Quality</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Commercial HVAC</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors text-destructive font-medium">24/7 Emergency Service</a></li>
+               <li><a href="/service/heating" className="hover:text-primary transition-colors">Heating Installation</a></li>
+               <li><a href="/service/air-conditioning" className="hover:text-primary transition-colors">Air Conditioning</a></li>
+               <li><a href="/service/hot-water" className="hover:text-primary transition-colors">Water Heaters</a></li>
+               <li><a href="/service/air-quality" className="hover:text-primary transition-colors">Indoor Air Quality</a></li>
+               <li><a href="/service/commercial-hvac" className="hover:text-primary transition-colors">Commercial HVAC</a></li>
+               <li><a href="/contact" className="hover:text-primary transition-colors text-destructive font-medium">24/7 Emergency Service</a></li>
             </ul>
           </div>
 
@@ -39,8 +39,9 @@ export function Footer() {
           <div>
             <h4 className="font-bold text-foreground text-lg mb-6">Company</h4>
             <ul className="space-y-3 text-muted-foreground">
-              <li><a href="#about" className="hover:text-primary transition-colors">About Us</a></li>
+               <li><a href="#about" className="hover:text-primary transition-colors">About Us</a></li>
               <li><a href="#reviews" className="hover:text-primary transition-colors">Testimonials</a></li>
+               <li><a href="/blog" className="hover:text-primary transition-colors">Blog</a></li>
               <li><a href="#" className="hover:text-primary transition-colors">Careers</a></li>
               <li><a href="#" className="hover:text-primary transition-colors">Privacy Policy</a></li>
             </ul>
@@ -52,18 +53,18 @@ export function Footer() {
             <ul className="space-y-4 text-muted-foreground mb-6">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span>Calgary, AB<br/>Serving the surrounding area</span>
+                 <span>4409 Valiant Drive NW<br/>Calgary, AB, Canada</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
                 <a href="tel:+14038284420" className="hover:text-primary transition-colors font-medium">
-                  (403) 828-4420
+                   (+1) 403 828 4420
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
-                <a href="mailto:info@veromechanical.ca" className="hover:text-primary transition-colors">
-                  info@veromechanical.ca
+                 <a href="mailto:Alvaro.hvacservices@gmail.com" className="hover:text-primary transition-colors break-all">
+                   Alvaro.hvacservices@gmail.com
                 </a>
               </li>
             </ul>

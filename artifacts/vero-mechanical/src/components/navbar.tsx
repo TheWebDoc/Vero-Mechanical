@@ -83,6 +83,7 @@ export function Navbar() {
           <a href="#about" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">About Us</a>
            <a href="/service/commercial-hvac" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
           <a href="#reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
+           <a href="/blog" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Blog</a>
         </nav>
 
         <div className="hidden lg:flex items-center gap-6">
@@ -133,6 +134,7 @@ export function Navbar() {
           <a href="#about" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">About Us</a>
           <a href="#commercial" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Commercial</a>
           <a href="#reviews" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Reviews</a>
+           <a href="/blog" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Blog</a>
           
           <div className="flex flex-col gap-3 mt-4 p-4">
             <a href="tel:+14038284420" className="flex items-center justify-center gap-2 text-primary font-bold text-lg">
