@@ -32,9 +32,9 @@ export function Navbar() {
 
         {/* Desktop Nav */}
         <nav className="hidden lg:flex items-center gap-8">
-          <a href="#services" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Services</a>
+           <a href="#services" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Services</a>
           <a href="#about" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">About Us</a>
-          <a href="#commercial" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
+           <a href="/service/commercial-hvac" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
           <a href="#reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
         </nav>
 

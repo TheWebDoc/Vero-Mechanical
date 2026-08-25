@@ -77,7 +77,7 @@ export function Services() {
                 <p className="text-muted-foreground leading-relaxed mb-6">
                   {service.description}
                 </p>
-                <a href="#contact" className="inline-flex items-center text-sm font-bold text-primary group-hover:text-secondary transition-colors">
+                <a href={`/service/${service.title === "Heating Systems" ? "heating" : service.title === "Air Conditioning" ? "air-conditioning" : service.title === "Hot Water" ? "hot-water" : service.title === "Indoor Air Quality" ? "air-quality" : service.title === "Commercial HVAC" ? "commercial-hvac" : "heating"}`} className="inline-flex items-center text-sm font-bold text-primary group-hover:text-secondary transition-colors">
                   Learn more <span className="ml-1 group-hover:translate-x-1 transition-transform">→</span>
                 </a>
               </motion.div>

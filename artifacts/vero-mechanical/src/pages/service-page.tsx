@@ -1,0 +1,130 @@
+import { ArrowRight, CheckCircle2, Clock3, Phone } from "lucide-react";
+import { Link, useParams } from "wouter";
+import { Navbar } from "@/components/navbar";
+import { Footer } from "@/components/footer";
+
+type ServiceContent = {
+  title: string;
+  eyebrow: string;
+  description: string;
+  services: string[];
+  intro: string;
+};
+
+const serviceContent: Record<string, ServiceContent> = {
+  heating: {
+    eyebrow: "Heating services",
+    title: "A warmer home, all winter long.",
+    description: "From a quick repair to a complete furnace installation, Vero Mechanical keeps Calgary homes safe, efficient, and comfortable through every cold snap.",
+    intro: "Our certified technicians take the guesswork out of heating. We explain what is happening, give you an honest recommendation, and do the work properly the first time.",
+    services: ["Furnace Installation", "Furnace Repair", "Furnace Tune-up", "Heating Products"],
+  },
+  "air-conditioning": {
+    eyebrow: "Air conditioning services",
+    title: "Quiet, reliable cooling for Calgary summers.",
+    description: "Stay comfortable when temperatures climb with air conditioning installation, repairs, tune-ups, and products sized for your home.",
+    intro: "The right cooling system should be dependable, efficient, and barely noticeable. Our team helps you choose and maintain a solution that feels good all summer.",
+    services: ["Air Conditioning Installation", "Air Conditioning Repair", "Air Conditioner Tune-ups", "Air Conditioning Products"],
+  },
+  "hot-water": {
+    eyebrow: "Hot water services",
+    title: "Hot water when you need it.",
+    description: "Get dependable hot water with expert installation and repair for traditional, tankless, and gas-powered systems.",
+    intro: "Whether you are replacing an aging tank or considering the efficiency of tankless hot water, Vero Mechanical provides practical advice and careful installation.",
+    services: ["Water Heater Installation", "Tankless Water Heater Services", "Hot Water Heater Repair", "Gas Line Repair"],
+  },
+  "air-quality": {
+    eyebrow: "Indoor air quality",
+    title: "Breathe easier at home.",
+    description: "Improve the air your family lives in with ventilation, filtration, humidification, and other thoughtful indoor air quality solutions.",
+    intro: "Calgary’s dry winters and changing seasons can make indoor air feel uncomfortable. We assess your home and recommend the right combination of equipment for cleaner, healthier air.",
+    services: ["Housing Ventilation", "Air Filtration", "Humidifiers", "Indoor Air Quality Assessment"],
+  },
+  "commercial-hvac": {
+    eyebrow: "Commercial HVAC services",
+    title: "Mechanical systems that keep business moving.",
+    description: "Reliable commercial heating, cooling, and ventilation solutions designed around your building, your schedule, and your customers.",
+    intro: "Your business cannot afford avoidable downtime. Vero Mechanical brings responsive service, practical planning, and dependable workmanship to commercial spaces across Calgary.",
+    services: ["Commercial Heating", "Commercial Air Conditioning", "Ventilation Systems", "Preventative Maintenance"],
+  },
+};
+
+const subserviceContent: Record<string, { category: string; title: string; description: string }> = {
+  "furnace-installation": { category: "heating", title: "Furnace installation", description: "A properly sized, professionally installed furnace gives your home dependable warmth and better efficiency through Calgary winters." },
+  "furnace-repair": { category: "heating", title: "Furnace repair", description: "When your furnace stops working, our technicians find the problem quickly and make a clear recommendation before any work begins." },
+  "furnace-tune-up": { category: "heating", title: "Furnace tune-up", description: "A seasonal tune-up helps your furnace run safely, efficiently, and reliably when you need it most." },
+  "heating-products": { category: "heating", title: "Heating products", description: "Explore trusted heating equipment selected to deliver dependable comfort and long-term value in Calgary homes." },
+  "air-conditioning-installations": { category: "air-conditioning", title: "Air conditioning installation", description: "Enjoy reliable summer comfort with an air conditioner selected, sized, and installed for your home." },
+  "air-conditioning-repair": { category: "air-conditioning", title: "Air conditioning repair", description: "Our team restores cool air quickly and helps you understand the repair options available for your system." },
+  "air-conditioning-tune-ups": { category: "air-conditioning", title: "Air conditioner tune-ups", description: "Keep your AC ready for hot weather with a careful tune-up that supports efficiency and fewer surprises." },
+  "air-conditioning-products": { category: "air-conditioning", title: "Air conditioning products", description: "Find a cooling solution that fits your space, comfort goals, and budget." },
+  "water-heater-installation": { category: "hot-water", title: "Water heater installation", description: "Get dependable hot water with a water heater installed carefully and configured for your home." },
+  "tankless-water-heater-services": { category: "hot-water", title: "Tankless water heater services", description: "Enjoy on-demand hot water and efficient performance with expert tankless service." },
+  "hot-water-heater-repair": { category: "hot-water", title: "Hot water heater repair", description: "We diagnose hot water problems clearly and help restore your system with the right repair." },
+  "gas-line-repair": { category: "hot-water", title: "Gas line repair", description: "Our licensed team handles gas line repairs with safety, care, and transparent communication." },
+  "housing-ventilation": { category: "air-quality", title: "Housing ventilation", description: "Balanced ventilation helps your home manage moisture, stale air, and seasonal comfort." },
+};
+
+export function ServicePage() {
+  const params = useParams<{ category?: string; subservice?: string }>();
+  const subservice = params.subservice ? subserviceContent[params.subservice] : undefined;
+  const categoryKey = subservice?.category ?? params.category ?? "heating";
+  const category = serviceContent[categoryKey] ?? serviceContent.heating;
+  const title = subservice?.title ?? category.title;
+  const description = subservice?.description ?? category.description;
+
+  return (
+    <div className="min-h-screen bg-background font-sans">
+      <Navbar />
+      <main>
+        <section className="relative overflow-hidden bg-primary pb-20 pt-40 text-white md:pb-28">
+          <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-secondary/20 blur-3xl" />
+          <div className="container relative mx-auto px-4 md:px-6">
+            <div className="max-w-3xl">
+              <Link href={`/service/${categoryKey}`} className="mb-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-secondary hover:text-white">
+                {category.eyebrow}
+              </Link>
+              <h1 className="max-w-3xl text-4xl font-bold leading-tight md:text-6xl">{title}</h1>
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">{description}</p>
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                <a href="#contact" className="inline-flex h-14 items-center justify-center rounded-full bg-secondary px-7 font-bold text-primary">
+                  Get a Free Quote <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+                <a href="tel:+14038284420" className="inline-flex h-14 items-center justify-center gap-2 rounded-full border border-white/25 px-7 font-bold text-white hover:bg-white hover:text-primary">
+                  <Phone className="h-4 w-4" /> Call (403) 828-4420
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="py-20 md:py-28">
+          <div className="container mx-auto grid gap-12 px-4 md:px-6 lg:grid-cols-[1fr_380px]">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-destructive">{category.eyebrow}</p>
+              <h2 className="mt-4 text-3xl font-bold text-foreground md:text-5xl">{subservice ? `Dependable ${subservice.title.toLowerCase()} from Vero.` : "Expert help from people who care."}</h2>
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">{category.intro}</p>
+              {!subservice && (
+                <div className="mt-10 grid gap-4 sm:grid-cols-2">
+                  {category.services.map((item) => (
+                    <Link key={item} href={`/service/${categoryKey}/${item.toLowerCase().replaceAll(" ", "-").replaceAll("air-conditioner", "air-conditioning")}`} className="flex items-center gap-3 rounded-2xl border border-border bg-white p-5 font-bold text-primary shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                      <CheckCircle2 className="h-5 w-5 shrink-0 text-secondary" /> {item}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+            <div id="contact" className="rounded-3xl bg-muted/60 p-7 md:p-8">
+              <Clock3 className="h-8 w-8 text-destructive" />
+              <h3 className="mt-5 text-2xl font-bold text-foreground">Need help today?</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Vero Mechanical is available 24/7 for urgent heating and cooling needs across Calgary.</p>
+              <a href="tel:+14038284420" className="mt-7 inline-flex h-12 w-full items-center justify-center rounded-xl bg-primary font-bold text-white">Call now</a>
+              <a href="sms:+14038284420" className="mt-3 inline-flex h-12 w-full items-center justify-center rounded-xl bg-secondary font-bold text-primary">Text our team</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  );
+}

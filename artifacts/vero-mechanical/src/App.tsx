@@ -4,6 +4,7 @@ import { ErrorBoundary } from '@/components/error-boundary';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import Home from '@/pages/home';
+import { ServicePage } from '@/pages/service-page';
 import NotFound from '@/pages/not-found';
 import {
   Route,
@@ -19,6 +20,8 @@ function Router() {
     <RoutedErrorBoundary>
       <Switch>
         <Route path="/" component={Home} />
+        <Route path="/service/:category/:subservice" component={ServicePage} />
+        <Route path="/service/:category" component={ServicePage} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>
