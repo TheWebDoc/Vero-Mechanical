@@ -9,6 +9,8 @@ type ServiceContent = {
   description: string;
   services: string[];
   intro: string;
+  details: string;
+  benefits: string[];
 };
 
 const serviceContent: Record<string, ServiceContent> = {
@@ -18,6 +20,8 @@ const serviceContent: Record<string, ServiceContent> = {
     description: "From a quick repair to a complete furnace installation, Vero Mechanical keeps Calgary homes safe, efficient, and comfortable through every cold snap.",
     intro: "Our certified technicians take the guesswork out of heating. We explain what is happening, give you an honest recommendation, and do the work properly the first time.",
     services: ["Furnace Installation", "Furnace Repair", "Furnace Tune-up", "Heating Products"],
+    details: "A dependable heating system is about more than warm air. It is about safe operation, balanced temperatures, and knowing your equipment will start when a Calgary cold snap arrives.",
+    benefits: ["Uneven rooms or weak airflow", "Furnaces that cycle on and off", "Unexpected increases in energy bills", "Noisy, aging, or unreliable equipment"],
   },
   "air-conditioning": {
     eyebrow: "Air conditioning services",
@@ -25,6 +29,8 @@ const serviceContent: Record<string, ServiceContent> = {
     description: "Stay comfortable when temperatures climb with air conditioning installation, repairs, tune-ups, and products sized for your home.",
     intro: "The right cooling system should be dependable, efficient, and barely noticeable. Our team helps you choose and maintain a solution that feels good all summer.",
     services: ["Air Conditioning Installation", "Air Conditioning Repair", "Air Conditioner Tune-ups", "Air Conditioning Products"],
+    details: "The best cooling system is matched to the home, installed with care, and maintained before the first hot day. We help Calgary families stay cool without unnecessary noise or wasted energy.",
+    benefits: ["Warm air coming from the vents", "AC units that leak or freeze", "Rooms that never cool evenly", "A system that needs frequent repairs"],
   },
   "hot-water": {
     eyebrow: "Hot water services",
@@ -32,6 +38,8 @@ const serviceContent: Record<string, ServiceContent> = {
     description: "Get dependable hot water with expert installation and repair for traditional, tankless, and gas-powered systems.",
     intro: "Whether you are replacing an aging tank or considering the efficiency of tankless hot water, Vero Mechanical provides practical advice and careful installation.",
     services: ["Water Heater Installation", "Tankless Water Heater Services", "Hot Water Heater Repair", "Gas Line Repair"],
+    details: "Your hot water system works hard every day. Our technicians help you choose practical equipment and keep it operating safely, efficiently, and consistently for your household.",
+    benefits: ["Running out of hot water", "Water that is too hot or too cold", "Rust, leaks, or unusual sounds", "An older tank ready for replacement"],
   },
   "air-quality": {
     eyebrow: "Indoor air quality",
@@ -39,6 +47,8 @@ const serviceContent: Record<string, ServiceContent> = {
     description: "Improve the air your family lives in with ventilation, filtration, humidification, and other thoughtful indoor air quality solutions.",
     intro: "Calgary’s dry winters and changing seasons can make indoor air feel uncomfortable. We assess your home and recommend the right combination of equipment for cleaner, healthier air.",
     services: ["Housing Ventilation", "Air Filtration", "Humidifiers", "Indoor Air Quality Assessment"],
+    details: "Indoor air can affect comfort, sleep, moisture levels, and the way your home feels in every season. We look at the whole environment rather than selling a one-size-fits-all fix.",
+    benefits: ["Dry winter air and static", "Excess moisture or condensation", "Dust that returns quickly", "Stale air or lingering household odours"],
   },
   "commercial-hvac": {
     eyebrow: "Commercial HVAC services",
@@ -46,6 +56,8 @@ const serviceContent: Record<string, ServiceContent> = {
     description: "Reliable commercial heating, cooling, and ventilation solutions designed around your building, your schedule, and your customers.",
     intro: "Your business cannot afford avoidable downtime. Vero Mechanical brings responsive service, practical planning, and dependable workmanship to commercial spaces across Calgary.",
     services: ["Commercial Heating", "Commercial Air Conditioning", "Ventilation Systems", "Preventative Maintenance"],
+    details: "Commercial spaces need mechanical systems that support the people and work inside them. We plan around your operating hours, respond quickly, and keep the details clear for owners and facility teams.",
+    benefits: ["Inconsistent temperatures across a building", "Unplanned equipment downtime", "Rising operating costs", "Maintenance that has fallen behind"],
   },
 };
 
@@ -111,6 +123,31 @@ export function ServicePage() {
                       <CheckCircle2 className="h-5 w-5 shrink-0 text-secondary" /> {item}
                     </Link>
                   ))}
+                </div>
+              )}
+              <div className="mt-12 grid gap-10 border-t border-border pt-10 md:grid-cols-2">
+                <div>
+                  <h3 className="text-2xl font-bold text-foreground">A better answer starts with listening.</h3>
+                  <p className="mt-4 leading-relaxed text-muted-foreground">{category.details}</p>
+                  <p className="mt-4 leading-relaxed text-muted-foreground">We arrive prepared, communicate clearly, and leave your space cared for. Whether you need an urgent repair or are planning ahead, our goal is a solution that makes sense for your home or business.</p>
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-foreground">{subservice ? "Why customers call Vero" : "You may need help if..."}</h3>
+                  <ul className="mt-5 space-y-4">
+                    {category.benefits.map((benefit) => (
+                      <li key={benefit} className="flex items-start gap-3 text-muted-foreground">
+                        <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-destructive" />
+                        <span>{subservice ? `You are dealing with ${benefit.toLowerCase()}.` : benefit}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+              {subservice && (
+                <div className="mt-10 rounded-3xl bg-primary p-7 text-white md:p-9">
+                  <p className="text-sm font-bold uppercase tracking-[0.18em] text-secondary">What to expect</p>
+                  <h3 className="mt-3 text-2xl font-bold">Clear recommendations. Careful work. No surprises.</h3>
+                  <p className="mt-4 max-w-2xl leading-relaxed text-white/75">We begin by understanding the symptoms, the age of your equipment, and what matters most to you. Then we explain the options in plain language so you can make a confident decision.</p>
                 </div>
               )}
             </div>
