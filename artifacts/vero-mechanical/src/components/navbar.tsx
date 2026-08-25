@@ -1,11 +1,12 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Phone, Menu, X } from "lucide-react";
+import { Phone, Menu, X, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -32,7 +33,53 @@ export function Navbar() {
 
         {/* Desktop Nav */}
         <nav className="hidden lg:flex items-center gap-8">
-           <a href="#services" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Services</a>
+           <div className="relative">
+             <button
+               type="button"
+               aria-expanded={servicesOpen}
+               onClick={() => setServicesOpen(!servicesOpen)}
+               className="flex items-center gap-1 text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider"
+             >
+               Services <ChevronDown className={`h-4 w-4 transition-transform ${servicesOpen ? "rotate-180" : ""}`} />
+             </button>
+             {servicesOpen && (
+               <div className="absolute left-1/2 top-full mt-5 w-[440px] -translate-x-1/2 rounded-2xl border border-border bg-white p-5 shadow-2xl">
+                 <div className="grid grid-cols-2 gap-x-6 gap-y-5">
+                   <div>
+                     <p className="mb-2 text-xs font-bold uppercase tracking-widest text-destructive">Heating</p>
+                     <a href="/service/heating" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Heating overview</a>
+                     <a href="/service/heating/furnace-installation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace installation</a>
+                     <a href="/service/heating/furnace-repair" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace repair</a>
+                     <a href="/service/heating/furnace-tune-up" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace tune-up</a>
+                     <a href="/service/heating/heating-products" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Heating products</a>
+                   </div>
+                   <div>
+                     <p className="mb-2 text-xs font-bold uppercase tracking-widest text-destructive">Air conditioning</p>
+                     <a href="/service/air-conditioning" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">AC overview</a>
+                     <a href="/service/air-conditioning/air-conditioning-installations" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">AC installation</a>
+                     <a href="/service/air-conditioning/air-conditioning-repair" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">AC repair</a>
+                     <a href="/service/air-conditioning/air-conditioning-tune-ups" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">AC tune-ups</a>
+                     <a href="/service/air-conditioning/air-conditioning-products" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">AC products</a>
+                   </div>
+                   <div>
+                     <p className="mb-2 text-xs font-bold uppercase tracking-widest text-destructive">Hot water</p>
+                     <a href="/service/hot-water" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Hot water overview</a>
+                     <a href="/service/hot-water/water-heater-installation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Water heater installation</a>
+                     <a href="/service/hot-water/tankless-water-heater-services" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Tankless water heaters</a>
+                     <a href="/service/hot-water/hot-water-heater-repair" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Water heater repair</a>
+                     <a href="/service/hot-water/gas-line-repair" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Gas line repair</a>
+                   </div>
+                   <div>
+                     <p className="mb-2 text-xs font-bold uppercase tracking-widest text-destructive">More services</p>
+                     <a href="/service/air-quality" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Indoor air quality</a>
+                     <a href="/service/air-quality/housing-ventilation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Housing ventilation</a>
+                     <a href="/service/commercial-hvac" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Commercial HVAC</a>
+                     <a href="#contact" onClick={() => setServicesOpen(false)} className="mt-3 block border-t border-border pt-3 text-sm font-bold text-destructive hover:text-primary">Need help now? Contact us →</a>
+                   </div>
+                 </div>
+               </div>
+             )}
+           </div>
           <a href="#about" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">About Us</a>
            <a href="/service/commercial-hvac" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
           <a href="#reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
@@ -62,7 +109,27 @@ export function Navbar() {
       {/* Mobile Nav */}
       {mobileMenuOpen && (
         <div className="lg:hidden absolute top-full left-0 w-full bg-white border-t border-border p-4 shadow-xl flex flex-col gap-4 animate-in slide-in-from-top-2">
-          <a href="#services" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Services</a>
+           <div className="border-b border-border px-4 py-3">
+             <button type="button" onClick={() => setServicesOpen(!servicesOpen)} className="flex w-full items-center justify-between text-left text-lg font-medium">
+               Services <ChevronDown className={`h-5 w-5 transition-transform ${servicesOpen ? "rotate-180" : ""}`} />
+             </button>
+             {servicesOpen && (
+               <div className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 pb-2">
+                 <a href="/service/heating" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Heating</a>
+                 <a href="/service/air-conditioning" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Air conditioning</a>
+                 <a href="/service/heating/furnace-installation" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace installation</a>
+                 <a href="/service/air-conditioning/air-conditioning-installations" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">AC installation</a>
+                 <a href="/service/heating/furnace-repair" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace repair</a>
+                 <a href="/service/air-conditioning/air-conditioning-repair" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">AC repair</a>
+                 <a href="/service/heating/furnace-tune-up" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace tune-up</a>
+                 <a href="/service/hot-water" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Hot water</a>
+                 <a href="/service/air-quality" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Air quality</a>
+                 <a href="/service/commercial-hvac" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Commercial HVAC</a>
+                 <a href="/service/air-quality/housing-ventilation" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Ventilation</a>
+                 <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-destructive">Contact us →</a>
+               </div>
+             )}
+           </div>
           <a href="#about" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">About Us</a>
           <a href="#commercial" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Commercial</a>
           <a href="#reviews" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Reviews</a>
