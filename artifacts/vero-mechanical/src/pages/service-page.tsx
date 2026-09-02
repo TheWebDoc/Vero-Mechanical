@@ -46,7 +46,7 @@ const serviceContent: Record<string, ServiceContent> = {
     title: "Breathe easier at home.",
     description: "Improve the air your family lives in with ventilation, filtration, humidification, and other thoughtful indoor air quality solutions.",
     intro: "Calgary’s dry winters and changing seasons can make indoor air feel uncomfortable. We assess your home and recommend the right combination of equipment for cleaner, healthier air.",
-    services: ["Housing Ventilation", "Air Filtration", "Humidifiers", "Indoor Air Quality Assessment"],
+    services: ["Duct Cleaning", "Humidifier Installation", "Filter Upgrade", "Thermostat Installation and Repair"],
     details: "Indoor air can affect comfort, sleep, moisture levels, and the way your home feels in every season. We look at the whole environment rather than selling a one-size-fits-all fix.",
     benefits: ["Dry winter air and static", "Excess moisture or condensation", "Dust that returns quickly", "Stale air or lingering household odours"],
   },
@@ -75,6 +75,10 @@ const subserviceContent: Record<string, { category: string; title: string; descr
   "hot-water-heater-repair": { category: "hot-water", title: "Hot water heater repair", description: "We diagnose hot water problems clearly and help restore your system with the right repair." },
   "gas-line-repair": { category: "hot-water", title: "Gas line repair", description: "Our licensed team handles gas line repairs with safety, care, and transparent communication." },
   "housing-ventilation": { category: "air-quality", title: "Housing ventilation", description: "Balanced ventilation helps your home manage moisture, stale air, and seasonal comfort." },
+  "duct-cleaning": { category: "air-quality", title: "Duct cleaning", description: "Professional duct cleaning helps remove built-up dust and debris so your HVAC system can move air more effectively." },
+  "humidifier-installation": { category: "air-quality", title: "Humidifier installation", description: "A whole-home humidifier adds balanced moisture during Calgary’s dry winters, helping your home feel warmer and more comfortable." },
+  "filter-upgrade": { category: "air-quality", title: "Filter upgrade", description: "Upgrade your HVAC filter for better everyday filtration and cleaner air without restricting the airflow your system needs." },
+  "thermostat-installation-and-repair": { category: "air-quality", title: "Thermostat installation and repair", description: "Get more reliable temperature control with expert thermostat installation, setup, and repair for your heating and cooling system." },
 };
 
 export function ServicePage() {

@@ -72,7 +72,11 @@ export function Navbar() {
                    <div>
                      <p className="mb-2 text-xs font-bold uppercase tracking-widest text-destructive">More services</p>
                      <a href="/service/air-quality" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Indoor air quality</a>
-                     <a href="/service/air-quality/housing-ventilation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Housing ventilation</a>
+                      <a href="/service/air-quality/duct-cleaning" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Duct cleaning</a>
+                      <a href="/service/air-quality/humidifier-installation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Humidifier installation</a>
+                      <a href="/service/air-quality/filter-upgrade" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Filter upgrade</a>
+                      <a href="/service/air-quality/thermostat-installation-and-repair" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Thermostat installation & repair</a>
+                      <a href="/service/air-quality/housing-ventilation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Housing ventilation</a>
                      <a href="/service/commercial-hvac" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Commercial HVAC</a>
                   <a href="/contact" onClick={() => setServicesOpen(false)} className="mt-3 block border-t border-border pt-3 text-sm font-bold text-destructive hover:text-primary">Need help now? Contact us →</a>
                    </div>
@@ -127,6 +131,10 @@ export function Navbar() {
                  <a href="/service/hot-water" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Hot water</a>
                  <a href="/service/air-quality" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Air quality</a>
                  <a href="/service/commercial-hvac" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Commercial HVAC</a>
+                  <a href="/service/air-quality/duct-cleaning" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Duct cleaning</a>
+                  <a href="/service/air-quality/humidifier-installation" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Humidifier installation</a>
+                  <a href="/service/air-quality/filter-upgrade" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Filter upgrade</a>
+                  <a href="/service/air-quality/thermostat-installation-and-repair" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Thermostat installation & repair</a>
                  <a href="/service/air-quality/housing-ventilation" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Ventilation</a>
                   <a href="/contact" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-destructive">Contact us →</a>
                </div>
