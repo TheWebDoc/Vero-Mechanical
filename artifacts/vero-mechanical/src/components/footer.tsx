@@ -40,7 +40,7 @@ export function Footer() {
             <h4 className="font-bold text-foreground text-lg mb-6">Company</h4>
             <ul className="space-y-3 text-muted-foreground">
                 <li><a href="/#about" className="hover:text-primary transition-colors">About Us</a></li>
-               <li><a href="/#reviews" className="hover:text-primary transition-colors">Testimonials</a></li>
+               <li><a href="/reviews" className="hover:text-primary transition-colors">Testimonials</a></li>
                <li><a href="/blog" className="hover:text-primary transition-colors">Blog</a></li>
                <li><a href="mailto:Alvaro.hvacservices@gmail.com?subject=Career%20opportunities" className="hover:text-primary transition-colors">Careers</a></li>
                <li><a href="/contact" className="hover:text-primary transition-colors">Privacy Policy</a></li>

@@ -86,7 +86,7 @@ export function Navbar() {
            </div>
           <a href="#about" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">About Us</a>
            <a href="/service/commercial-hvac" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Commercial</a>
-          <a href="#reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
+           <a href="/reviews" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Reviews</a>
            <a href="/blog" className="text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Blog</a>
             <a href="/contact" className="mr-4 whitespace-nowrap text-foreground hover:text-secondary font-medium transition-colors text-sm uppercase tracking-wider">Contact</a>
         </nav>
@@ -142,7 +142,7 @@ export function Navbar() {
            </div>
           <a href="#about" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">About Us</a>
           <a href="#commercial" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Commercial</a>
-          <a href="#reviews" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Reviews</a>
+           <a href="/reviews" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Reviews</a>
            <a href="/blog" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Blog</a>
            <a href="/contact" onClick={() => setMobileMenuOpen(false)} className="px-4 py-3 text-lg font-medium border-b border-border">Contact</a>
           

@@ -7,6 +7,7 @@ import Home from '@/pages/home';
 import { ServicePage } from '@/pages/service-page';
 import Blog from '@/pages/blog';
 import Contact from '@/pages/contact';
+import Reviews from '@/pages/reviews';
 import NotFound from '@/pages/not-found';
 import {
   Route,
@@ -26,6 +27,7 @@ function Router() {
         <Route path="/service/:category" component={ServicePage} />
         <Route path="/blog" component={Blog} />
         <Route path="/contact" component={Contact} />
+        <Route path="/reviews" component={Reviews} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>
