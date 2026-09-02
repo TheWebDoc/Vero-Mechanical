@@ -1,5 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
-import hvacSystem from "@assets/hvac-system.jpg";
+import teamPhoto from "@assets/portada3_1788319691985.jpg";
 import { motion } from "framer-motion";
 
 const reasons = [
@@ -36,8 +36,8 @@ export function WhyChooseUs() {
           >
             <div className="relative rounded-2xl overflow-hidden aspect-[4/5] md:aspect-square lg:aspect-[4/5] shadow-2xl">
               <img 
-                src={hvacSystem} 
-                alt="Immaculate mechanical room installation" 
+                src={teamPhoto} 
+                alt="Vero Mechanical team outdoors in Calgary" 
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />

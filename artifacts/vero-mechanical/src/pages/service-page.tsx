@@ -2,6 +2,9 @@ import { ArrowRight, CheckCircle2, Clock3, Phone } from "lucide-react";
 import { Link, useParams } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import acRepairPhoto from "@assets/ac_repair1_1788319730576.jpg";
+import furnaceMaintenancePhoto from "@assets/furnace_maintainance_1788319746800.jpg";
+import homeServicePhoto from "@assets/general4_1788319772569.jpg";
 
 type ServiceContent = {
   title: string;
@@ -81,6 +84,12 @@ const subserviceContent: Record<string, { category: string; title: string; descr
   "thermostat-installation-and-repair": { category: "air-quality", title: "Thermostat installation and repair", description: "Get more reliable temperature control with expert thermostat installation, setup, and repair for your heating and cooling system." },
 };
 
+const serviceImages: Record<string, { src: string; alt: string }> = {
+  heating: { src: furnaceMaintenancePhoto, alt: "Vero Mechanical technician maintaining a furnace" },
+  "air-conditioning": { src: acRepairPhoto, alt: "Vero Mechanical technician repairing an air conditioner" },
+  "air-quality": { src: homeServicePhoto, alt: "Vero Mechanical technician visiting a Calgary home" },
+};
+
 export function ServicePage() {
   const params = useParams<{ category?: string; subservice?: string }>();
   const subservice = params.subservice ? subserviceContent[params.subservice] : undefined;
@@ -88,6 +97,7 @@ export function ServicePage() {
   const category = serviceContent[categoryKey] ?? serviceContent.heating;
   const title = subservice?.title ?? category.title;
   const description = subservice?.description ?? category.description;
+  const serviceImage = serviceImages[categoryKey];
 
   return (
     <div className="min-h-screen bg-background font-sans">
@@ -155,12 +165,19 @@ export function ServicePage() {
                 </div>
               )}
             </div>
-            <div id="contact" className="rounded-3xl bg-muted/60 p-7 md:p-8">
-              <Clock3 className="h-8 w-8 text-destructive" />
-              <h3 className="mt-5 text-2xl font-bold text-foreground">Need help today?</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Vero Mechanical is available 24/7 for urgent heating and cooling needs across Calgary.</p>
-              <a href="tel:+14038284420" className="mt-7 inline-flex h-12 w-full items-center justify-center rounded-xl bg-primary font-bold text-white">Call now</a>
-              <a href="sms:+14038284420" className="mt-3 inline-flex h-12 w-full items-center justify-center rounded-xl bg-secondary font-bold text-primary">Text our team</a>
+            <div className="space-y-6">
+              {serviceImage && (
+                <div className="overflow-hidden rounded-3xl shadow-lg">
+                  <img src={serviceImage.src} alt={serviceImage.alt} className="aspect-[4/3] w-full object-cover" />
+                </div>
+              )}
+              <div id="contact" className="rounded-3xl bg-muted/60 p-7 md:p-8">
+                <Clock3 className="h-8 w-8 text-destructive" />
+                <h3 className="mt-5 text-2xl font-bold text-foreground">Need help today?</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Vero Mechanical is available 24/7 for urgent heating and cooling needs across Calgary.</p>
+                <a href="tel:+14038284420" className="mt-7 inline-flex h-12 w-full items-center justify-center rounded-xl bg-primary font-bold text-white">Call now</a>
+                <a href="sms:+14038284420" className="mt-3 inline-flex h-12 w-full items-center justify-center rounded-xl bg-secondary font-bold text-primary">Text our team</a>
+              </div>
             </div>
           </div>
         </section>

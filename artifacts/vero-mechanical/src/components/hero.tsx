@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Star, ShieldCheck, Clock, MessageSquare, Send, CheckCircle2 } from "lucide-react";
-import heroBg from "@assets/hero-bg.jpg";
+import heroBg from "@assets/portada9_1788319705499.jpg";
 import { motion } from "framer-motion";
 
 export function Hero() {
@@ -18,7 +18,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroBg} 
-          alt="Premium home in Calgary" 
+          alt="Vero Mechanical team in Calgary" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-primary/80 mix-blend-multiply" />
