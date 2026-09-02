@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { CheckCircle2, Mail, MapPin, Phone, Send } from "lucide-react";
+import { CheckCircle2, Mail, Phone, Send } from "lucide-react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/navbar";
@@ -36,10 +36,6 @@ export default function Contact() {
                   <span className="rounded-xl bg-secondary p-3 text-primary"><Mail className="h-5 w-5" /></span>
                   <span><strong className="block break-all text-lg">Alvaro.hvacservices@gmail.com</strong><small className="text-muted-foreground">Email the Vero Mechanical team</small></span>
                 </a>
-                <div className="flex items-start gap-4 text-foreground">
-                  <span className="rounded-xl bg-secondary p-3 text-primary"><MapPin className="h-5 w-5" /></span>
-                  <span><strong className="block text-lg">4409 Valiant Drive NW</strong><small className="text-muted-foreground">Calgary, AB, Canada</small></span>
-                </div>
               </div>
               <div className="mt-12 rounded-2xl border-l-4 border-secondary bg-muted/60 p-6">
                 <p className="font-bold text-foreground">Emergency heating or cooling issue?</p>

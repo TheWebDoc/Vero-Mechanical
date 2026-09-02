@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
@@ -51,10 +51,6 @@ export function Footer() {
           <div>
             <h4 className="font-bold text-foreground text-lg mb-6">Contact Us</h4>
             <ul className="space-y-4 text-muted-foreground mb-6">
-              <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                 <span>4409 Valiant Drive NW<br/>Calgary, AB, Canada</span>
-              </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
                 <a href="tel:+14038284420" className="hover:text-primary transition-colors font-medium">
