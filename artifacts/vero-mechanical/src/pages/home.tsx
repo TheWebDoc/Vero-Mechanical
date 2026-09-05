@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
 import { Services } from "@/components/services";
+import { ServiceArea } from "@/components/service-area";
 import { EmergencyBanner } from "@/components/emergency-banner";
 import { WhyChooseUs } from "@/components/why-choose-us";
 import { Testimonials } from "@/components/testimonials";
@@ -13,6 +14,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <ServiceArea />
         <Services />
         <EmergencyBanner />
         <WhyChooseUs />

@@ -38,18 +38,12 @@ export function Hero() {
               Calgary's Premier HVAC Experts
             </div>
             
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6">
-              Total Comfort, <br />
-              <span className="text-secondary relative">
-                Zero Compromise.
-                <svg className="absolute w-full h-3 -bottom-1 left-0 text-secondary" viewBox="0 0 100 10" preserveAspectRatio="none">
-                  <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="2" fill="transparent" />
-                </svg>
-              </span>
+            <h1 className="max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl">
+              Professional <span className="text-secondary">Mechanical Services</span>
             </h1>
             
             <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl font-light leading-relaxed">
-              Family-owned and relentlessly professional. We deliver expert heating, cooling, and air quality solutions for Calgary homes that demand the best.
+              Vero Mechanical provides HVAC, plumbing, piping, installation, maintenance, and repair for Calgary homeowners, commercial properties, and industrial customers.
             </p>
             
             <div className="mb-10 flex flex-col gap-4 sm:flex-row">
