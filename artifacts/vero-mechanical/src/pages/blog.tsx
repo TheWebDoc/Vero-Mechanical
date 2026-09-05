@@ -6,11 +6,12 @@ import { Footer } from "@/components/footer";
 const posts = [
   {
     category: "Heating",
-    date: "January 15, 2026",
-    title: "What to know before replacing your furnace in Calgary",
-    excerpt: "A practical guide to furnace age, efficiency, sizing, and the questions worth asking before you invest in a new heating system.",
-    readTime: "6 min read",
+    date: "September 4, 2026",
+    title: "Furnace Repair in Calgary: How to Prepare Your Home for Winter",
+    excerpt: "Learn the common warning signs of furnace trouble, simple pre-winter checks, and when to contact a qualified heating professional.",
+    readTime: "7 min read",
     accent: "from-primary to-[#29298c]",
+    href: "/blog/furnace-repair-calgary",
   },
   {
     category: "Indoor air quality",
@@ -19,6 +20,7 @@ const posts = [
     excerpt: "Learn how humidity affects comfort, sleep, and your home, plus the simple ways a properly balanced ventilation system can help.",
     readTime: "5 min read",
     accent: "from-[#087f87] to-primary",
+    href: "/contact",
   },
   {
     category: "Air conditioning",
@@ -27,6 +29,7 @@ const posts = [
     excerpt: "A seasonal checklist to help your AC run efficiently, avoid surprise breakdowns, and keep every room comfortable when the heat arrives.",
     readTime: "4 min read",
     accent: "from-[#b83232] to-primary",
+    href: "/contact",
   },
 ];
 
@@ -66,7 +69,7 @@ export default function Blog() {
                     </div>
                     <h3 className="mt-5 text-xl font-bold leading-snug text-foreground">{post.title}</h3>
                     <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{post.excerpt}</p>
-                    <a href="/contact" className="mt-6 inline-flex items-center text-sm font-bold text-primary transition-colors group-hover:text-destructive">Read article <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" /></a>
+                    <a href={post.href} className="mt-6 inline-flex items-center text-sm font-bold text-primary transition-colors group-hover:text-destructive">Read article <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" /></a>
                   </div>
                 </article>
               ))}

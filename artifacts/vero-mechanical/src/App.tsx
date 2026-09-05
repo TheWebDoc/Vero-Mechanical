@@ -6,6 +6,7 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 import Home from '@/pages/home';
 import { ServicePage } from '@/pages/service-page';
 import Blog from '@/pages/blog';
+import FurnaceRepairCalgary from '@/pages/furnace-repair-calgary';
 import Contact from '@/pages/contact';
 import Reviews from '@/pages/reviews';
 import NotFound from '@/pages/not-found';
@@ -26,6 +27,7 @@ function Router() {
         <Route path="/service/:category/:subservice" component={ServicePage} />
         <Route path="/service/:category" component={ServicePage} />
         <Route path="/blog" component={Blog} />
+        <Route path="/blog/furnace-repair-calgary" component={FurnaceRepairCalgary} />
         <Route path="/contact" component={Contact} />
         <Route path="/reviews" component={Reviews} />
         <Route component={NotFound} />
