@@ -1,0 +1,9 @@
+<svg width="640" height="140" viewBox="0 0 640 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Vero Mechanical</title>
+  <desc id="logo-desc">Vero Mechanical wordmark</desc>
+  <rect x="4" y="10" width="120" height="120" rx="28" fill="#17166B"/>
+  <path d="M29 38L64 103L99 38H79L64 70L49 38H29Z" fill="#FFC20A"/>
+  <path d="M64 26L73 38H55L64 26Z" fill="#E32929"/>
+  <text x="148" y="76" fill="#17166B" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="1">VERO</text>
+  <text x="151" y="111" fill="#17166B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="6">MECHANICAL</text>
+</svg>
