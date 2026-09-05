@@ -10,9 +10,12 @@ export function Footer() {
           {/* Brand Col */}
           <div className="lg:col-span-1">
             <img 
-              src="https://veromechanical.ca/wp-content/themes/veromechanical/images/logo.png" 
-              alt="Vero Mechanical Logo" 
+              src="/vero-mechanical-logo.svg" 
+              alt="Vero Mechanical" 
               className="h-12 object-contain mb-6"
+              width="256"
+              height="56"
+              loading="lazy"
             />
             <p className="text-muted-foreground mb-6 leading-relaxed">
               Premium heating, cooling, and mechanical solutions for Calgary's most discerning homeowners and businesses.
