@@ -10,11 +10,11 @@ export function Footer() {
           {/* Brand Col */}
           <div className="lg:col-span-1">
             <img 
-              src="/vero-mechanical-logo.svg" 
-              alt="Vero Mechanical" 
-              className="h-12 object-contain mb-6"
-              width="256"
-              height="56"
+              src="/vero-mechanical-logo.png" 
+              alt="Vero Mechanical Heating and Cooling" 
+              className="mb-6 h-28 w-28 object-contain"
+              width="224"
+              height="224"
               loading="lazy"
             />
             <p className="text-muted-foreground mb-6 leading-relaxed">
