@@ -26,15 +26,13 @@ export function Hero() {
 
   return (
     <section className="relative flex items-center overflow-hidden pb-16 pt-28 md:pb-20 md:pt-36">
-      {/* Background Image with Overlay */}
+      {/* Full-bleed background image */}
       <div className="absolute inset-0 z-0">
         <img 
           src={heroBg} 
           alt="Vero Mechanical team in Calgary" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-primary/80 mix-blend-multiply" />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-transparent" />
       </div>
 
       <div className="container relative z-10 mx-auto px-4 md:px-6">
@@ -45,16 +43,16 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white text-sm font-medium mb-6 backdrop-blur-sm">
+            <div className="hero-copy-shadow inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm font-medium text-white mb-6 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
               Calgary's Premier HVAC Experts
             </div>
             
-            <h1 className="max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl">
+            <h1 className="hero-copy-shadow max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl">
               Professional <span className="text-secondary">Mechanical Services</span>
             </h1>
             
-            <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl font-light leading-relaxed">
+            <p className="hero-copy-shadow mb-10 max-w-2xl text-lg font-light leading-relaxed text-white md:text-xl">
               Vero Mechanical provides HVAC, plumbing, piping, installation, maintenance, and repair for Calgary homeowners, commercial properties, and industrial customers.
             </p>
             
@@ -68,7 +66,7 @@ export function Hero() {
               </a>
             </div>
             
-            <div className="grid grid-cols-1 gap-6 border-t border-white/15 pt-8 sm:grid-cols-3">
+            <div className="hero-copy-shadow grid grid-cols-1 gap-6 border-t border-white/15 pt-8 sm:grid-cols-3">
               <div className="flex min-w-0 items-center gap-3">
                 <div className="bg-secondary p-2 rounded-lg text-primary">
                   <Star className="w-5 h-5 fill-current" />
