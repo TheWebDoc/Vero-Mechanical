@@ -3,13 +3,25 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Star, ShieldCheck, Clock, MessageSquare, Send, CheckCircle2 } from "lucide-react";
 import heroBg from "@assets/portada9_1788319705499.jpg";
 import { motion } from "framer-motion";
+import { submitNetlifyForm } from "@/lib/netlify-form";
 
 export function Hero() {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState(false);
 
-  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setSubmitError(false);
+    try {
+      await submitNetlifyForm(event.currentTarget, "quote-request");
+      setSubmitted(true);
+    } catch {
+      setSubmitError(true);
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -109,7 +121,9 @@ export function Hero() {
                 <button type="button" onClick={() => setSubmitted(false)} className="mt-4 text-sm font-bold text-primary underline underline-offset-4">Send another request</button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-3">
+              <form name="quote-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="space-y-3">
+                <input type="hidden" name="form-name" value="quote-request" />
+                <div hidden><label>Don’t fill this out: <input name="bot-field" /></label></div>
                 <input required name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
                 <input required type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
                 <select name="service" aria-label="Service needed" defaultValue="" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm text-slate-500 outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40">
@@ -122,10 +136,11 @@ export function Hero() {
                   <option>Emergency service</option>
                 </select>
                 <textarea name="message" placeholder="Anything else we should know?" aria-label="Anything else we should know?" rows={3} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                <Button type="submit" size="lg" className="h-12 w-full rounded-xl font-bold shadow-lg shadow-primary/20">
-                  Request a Free Quote
+                <Button type="submit" size="lg" disabled={submitting} className="h-12 w-full rounded-xl font-bold shadow-lg shadow-primary/20">
+                  {submitting ? "Sending request..." : "Request a Free Quote"}
                   <Send className="ml-2 h-4 w-4" />
                 </Button>
+                {submitError && <p role="alert" className="text-sm font-medium text-destructive">We couldn’t send your request. Please call (403) 828-4420 or email the Vero team directly.</p>}
               </form>
             )}
 

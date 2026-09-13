@@ -4,9 +4,26 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import { submitNetlifyForm } from "@/lib/netlify-form";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState(false);
+
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setSubmitting(true);
+    setSubmitError(false);
+    try {
+      await submitNetlifyForm(event.currentTarget, "contact-request");
+      setSubmitted(true);
+    } catch {
+      setSubmitError(true);
+    } finally {
+      setSubmitting(false);
+    }
+  }
 
   return (
     <div className="min-h-screen bg-background font-sans">
@@ -55,7 +72,9 @@ export default function Contact() {
                 <>
                   <h2 className="text-2xl font-bold text-foreground">Send us a message</h2>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Complete the form and we’ll follow up with a clear next step.</p>
-                  <form onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }} className="mt-7 space-y-4">
+                  <form name="contact-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="mt-7 space-y-4">
+                    <input type="hidden" name="form-name" value="contact-request" />
+                    <div hidden><label>Don’t fill this out: <input name="bot-field" /></label></div>
                     <input required name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
                     <input required type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
                     <input type="email" name="email" placeholder="Email address" aria-label="Email address" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
@@ -64,7 +83,8 @@ export default function Contact() {
                       <option>Heating and furnace</option><option>Air conditioning</option><option>Hot water</option><option>Indoor air quality</option><option>Commercial HVAC</option><option>Emergency service</option>
                     </select>
                     <textarea required name="message" placeholder="Tell us a little about what you need..." aria-label="Tell us a little about what you need" rows={5} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                    <Button type="submit" size="lg" className="h-12 w-full rounded-xl font-bold">Send message <Send className="ml-2 h-4 w-4" /></Button>
+                    <Button type="submit" size="lg" disabled={submitting} className="h-12 w-full rounded-xl font-bold">{submitting ? "Sending message..." : "Send message"} <Send className="ml-2 h-4 w-4" /></Button>
+                    {submitError && <p role="alert" className="text-sm font-medium text-destructive">We couldn’t send your message. Please call (403) 828-4420 or email the Vero team directly.</p>}
                   </form>
                 </>
               )}
