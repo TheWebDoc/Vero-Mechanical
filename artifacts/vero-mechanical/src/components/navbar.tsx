@@ -19,7 +19,7 @@ export function Navbar() {
   return (
     <header
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        isScrolled ? "bg-white/95 backdrop-blur-md shadow-sm py-3" : "bg-white py-5"
+        isScrolled ? "bg-white/95 backdrop-blur-md shadow-sm py-2" : "bg-white py-3"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
@@ -27,9 +27,9 @@ export function Navbar() {
           <img 
             src="/vero-mechanical-logo.png" 
             alt="Vero Mechanical Heating and Cooling" 
-            className="h-14 w-14 object-contain md:h-16 md:w-16"
-            width="128"
-            height="128"
+            className="h-20 w-20 object-contain md:h-24 md:w-24"
+            width="192"
+            height="192"
           />
         </Link>
 

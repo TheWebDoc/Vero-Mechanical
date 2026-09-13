@@ -12,9 +12,9 @@ export function Footer() {
             <img 
               src="/vero-mechanical-logo.png" 
               alt="Vero Mechanical Heating and Cooling" 
-              className="mb-6 h-28 w-28 object-contain"
-              width="224"
-              height="224"
+              className="mb-6 h-40 w-40 object-contain"
+              width="320"
+              height="320"
               loading="lazy"
             />
             <p className="text-muted-foreground mb-6 leading-relaxed">
