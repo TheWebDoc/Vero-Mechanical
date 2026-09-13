@@ -61,7 +61,7 @@ export function Hero() {
                 Get Your Free Quote
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
-              <a href="#services" className="inline-flex h-14 items-center justify-center rounded-full border border-white/30 px-7 font-bold text-white transition-colors hover:bg-white hover:text-primary">
+              <a href="#services" className="inline-flex h-14 items-center justify-center rounded-full bg-primary px-7 font-bold text-white shadow-lg shadow-primary/25 transition-transform hover:-translate-y-0.5 hover:bg-primary/90">
                 Explore Services
               </a>
             </div>
