@@ -16,7 +16,7 @@ export default function Contact() {
     setSubmitting(true);
     setSubmitError(false);
     try {
-      await submitNetlifyForm(event.currentTarget, "contact-request");
+      await submitNetlifyForm(event.currentTarget, "contact");
       setSubmitted(true);
     } catch {
       setSubmitError(true);
@@ -72,8 +72,8 @@ export default function Contact() {
                 <>
                   <h2 className="text-2xl font-bold text-foreground">Send us a message</h2>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Complete the form and we’ll follow up with a clear next step.</p>
-                  <form name="contact-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="mt-7 space-y-4">
-                    <input type="hidden" name="form-name" value="contact-request" />
+                  <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="mt-7 space-y-4">
+                    <input type="hidden" name="form-name" value="contact" />
                     <div hidden><label>Don’t fill this out: <input name="bot-field" /></label></div>
                     <div className="space-y-1">
                       <label htmlFor="contact-name" className="text-xs font-semibold text-slate-700">Name <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>

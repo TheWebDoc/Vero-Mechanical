@@ -15,7 +15,7 @@ export function Hero() {
     setSubmitting(true);
     setSubmitError(false);
     try {
-      await submitNetlifyForm(event.currentTarget, "quote-request");
+      await submitNetlifyForm(event.currentTarget, "contact");
       setSubmitted(true);
     } catch {
       setSubmitError(true);
@@ -119,8 +119,8 @@ export function Hero() {
                 <button type="button" onClick={() => setSubmitted(false)} className="mt-4 text-sm font-bold text-primary underline underline-offset-4">Send another request</button>
               </div>
             ) : (
-              <form name="quote-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="space-y-3">
-                <input type="hidden" name="form-name" value="quote-request" />
+              <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="space-y-3">
+                <input type="hidden" name="form-name" value="contact" />
                 <div hidden><label>Don’t fill this out: <input name="bot-field" /></label></div>
                 <div className="space-y-1">
                   <label htmlFor="quote-name" className="text-xs font-semibold text-slate-700">Name <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
