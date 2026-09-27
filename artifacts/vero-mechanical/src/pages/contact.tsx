@@ -75,14 +75,23 @@ export default function Contact() {
                   <form name="contact-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="mt-7 space-y-4">
                     <input type="hidden" name="form-name" value="contact-request" />
                     <div hidden><label>Don’t fill this out: <input name="bot-field" /></label></div>
-                    <input required name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                    <input required type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                    <input type="email" name="email" placeholder="Email address" aria-label="Email address" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                    <select required name="service" defaultValue="" aria-label="Service needed" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm text-slate-500 outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40">
+                    <div className="space-y-1">
+                      <label htmlFor="contact-name" className="text-xs font-semibold text-slate-700">Name <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
+                      <input required id="contact-name" name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    </div>
+                    <div className="space-y-1">
+                      <label htmlFor="contact-phone" className="text-xs font-semibold text-slate-700">Phone number <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
+                      <input required id="contact-phone" type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    </div>
+                    <div className="space-y-1">
+                      <label htmlFor="contact-email" className="text-xs font-semibold text-slate-700">Email address <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
+                      <input required id="contact-email" type="email" name="email" placeholder="Email address" aria-label="Email address" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    </div>
+                    <select name="service" defaultValue="" aria-label="Service needed" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm text-slate-500 outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40">
                       <option value="" disabled>What can we help with?</option>
                       <option>Heating and furnace</option><option>Air conditioning</option><option>Hot water</option><option>Indoor air quality</option><option>Commercial HVAC</option><option>Emergency service</option>
                     </select>
-                    <textarea required name="message" placeholder="Tell us a little about what you need..." aria-label="Tell us a little about what you need" rows={5} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    <textarea name="message" placeholder="Tell us a little about what you need..." aria-label="Tell us a little about what you need" rows={5} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
                     <Button type="submit" size="lg" disabled={submitting} className="h-12 w-full rounded-xl font-bold">{submitting ? "Sending message..." : "Send message"} <Send className="ml-2 h-4 w-4" /></Button>
                     {submitError && <p role="alert" className="text-sm font-medium text-destructive">We couldn’t send your message. Please call (403) 828-4420 or email the Vero team directly.</p>}
                   </form>

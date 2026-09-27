@@ -122,9 +122,18 @@ export function Hero() {
               <form name="quote-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit} className="space-y-3">
                 <input type="hidden" name="form-name" value="quote-request" />
                 <div hidden><label>Don’t fill this out: <input name="bot-field" /></label></div>
-                <input required name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                <input required type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
-                <input type="email" name="email" placeholder="Email address (optional)" aria-label="Email address (optional)" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                <div className="space-y-1">
+                  <label htmlFor="quote-name" className="text-xs font-semibold text-slate-700">Name <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
+                  <input required id="quote-name" name="name" placeholder="Your name" aria-label="Your name" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                </div>
+                <div className="space-y-1">
+                  <label htmlFor="quote-phone" className="text-xs font-semibold text-slate-700">Phone number <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
+                  <input required id="quote-phone" type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                </div>
+                <div className="space-y-1">
+                  <label htmlFor="quote-email" className="text-xs font-semibold text-slate-700">Email address <span className="text-destructive" aria-hidden="true">*</span><span className="sr-only"> required</span></label>
+                  <input required id="quote-email" type="email" name="email" placeholder="Email address" aria-label="Email address" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                </div>
                 <select name="service" aria-label="Service needed" defaultValue="" className="h-12 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 text-sm text-slate-500 outline-none transition focus:border-primary focus:ring-2 focus:ring-secondary/40">
                   <option value="" disabled>What can we help with?</option>
                   <option>Heating & furnace</option>
