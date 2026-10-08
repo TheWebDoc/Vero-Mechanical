@@ -28,3 +28,17 @@ mtime_ms = 1791429017192
 storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:489de534-c9f3-4da4-ac99-14a261630286/05888d73-5835-4106-b345-43440cd467e8/d7a53cef-208c-4b7c-88f0-30993f30d015"
 storage_version_token = "1791429048037188"
 content_type = "text/html"
+
+[[outputs]]
+id = "ropIUsnPkDDuKsKFCYvDy"
+uri = "file://artifacts/vero-mechanical/vero-mechanical-netlify.zip"
+type = "unspecified"
+title = "Vero Mechanical website ZIP for Netlify"
+description = "Checked static-site ZIP for drag-and-drop deployment. Includes the full site, root-level index, SEO files, and Netlify redirects."
+logical_id = "01136ddb-ba5b-4af9-bcf6-fd67c8f77112"
+content_hash = "sha256:e24fcfcbaf55687b8676e2eab7f1bf3ae134ed49e0dc124e81e53c636c3d6c0d"
+size = 1427150
+mtime_ms = 1791434634503
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:489de534-c9f3-4da4-ac99-14a261630286/01136ddb-ba5b-4af9-bcf6-fd67c8f77112/9d972c85-3230-44d2-877b-17adc2c8aef9"
+storage_version_token = "1791434654849000"
+content_type = "application/octet-stream"
