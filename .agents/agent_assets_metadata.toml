@@ -14,3 +14,17 @@ mtime_ms = 1790538165139
 storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:489de534-c9f3-4da4-ac99-14a261630286/ad2c5035-8501-4e5f-8ff7-02695032a120/f3cd21f5-5eb6-48e0-954a-d36ea22477b5"
 storage_version_token = "1790538273369556"
 content_type = "application/octet-stream"
+
+[[outputs]]
+id = "J9rSXg9EaMi8TYgnw9pv0"
+uri = "file://deliverables/google-business-winter/winter-posts-approval.html"
+type = "html"
+title = "Eight winter Google Business Profile drafts"
+description = "Offline review pack with post copy, supplied photos, service links, suggested timing and approval checklist. Nothing published."
+logical_id = "05888d73-5835-4106-b345-43440cd467e8"
+content_hash = "sha256:e3cce3db49d37456196045c3a674caddea18ec6bf8c4d915a28ede1111469303"
+size = 18330396
+mtime_ms = 1791429017192
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:489de534-c9f3-4da4-ac99-14a261630286/05888d73-5835-4106-b345-43440cd467e8/d7a53cef-208c-4b7c-88f0-30993f30d015"
+storage_version_token = "1791429048037188"
+content_type = "text/html"

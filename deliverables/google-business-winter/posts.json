@@ -1,0 +1,115 @@
+{
+  "business": "Vero Mechanical",
+  "season": "Winter 2026–2027",
+  "status": "Drafts for approval — not published or scheduled",
+  "postType": "Update",
+  "button": "Learn more",
+  "approvalNotes": [
+    "Approve each post's wording, photo and destination before publishing. Suggested timing is an editorial sequence, not a booked schedule.",
+    "Photos are existing user-provided uploads, not retrieved from Drive. Confirm permission for Google Business Profile use and consent of identifiable people. No photo is represented as showing a particular customer's job, installation or neighbourhood.",
+    "No dedicated humidifier image was supplied. The humidifier posts use a general branded team photo; replace it with an approved humidifier photo if preferred.",
+    "Copy uses Vero Mechanical to match the current website. Confirm the correct listing and its display name before publishing, since the meeting notes also use Alvaro's HVAC.",
+    "The website's configured service URLs returned HTTP 200 on October 8, 2026. This checks reachability, not full rendered content or whether the latest website changes have been deployed. Recheck each destination in a browser before publication.",
+    "No account access has been verified. Publication requires explicit approval and verified access to the correct Google Business Profile.",
+    "These are educational updates, not Offers. No prices, discounts, testimonials, rankings, traffic figures or response-time guarantees are included."
+  ],
+  "photos": {
+    "furnace": {
+      "path": "attached_assets/furnace_maintainance_1788319746800.jpg",
+      "alt": "Technician working on an open furnace.",
+      "note": "Professional service image; do not frame this as a homeowner DIY task."
+    },
+    "winterTeam": {
+      "path": "attached_assets/portada3_1788319691985.jpg",
+      "alt": "Two people wearing Vero Mechanical branding outdoors with snow in the background.",
+      "note": "General branded winter image; not a humidifier or a specific service-area job."
+    },
+    "calgaryTeam": {
+      "path": "attached_assets/portada9_1788319705499.jpg",
+      "alt": "Two people wearing Vero Mechanical branding with the Calgary skyline behind them.",
+      "note": "General branded Calgary image; not evidence of a specific installation."
+    }
+  },
+  "posts": [
+    {
+      "id": 1,
+      "title": "Prepare your furnace before colder weather",
+      "timing": "Late October — winter preparation",
+      "service": "Furnace tune-up",
+      "body": "Before Calgary's colder weather settles in, give your heating system some attention. Check the filter according to the equipment instructions, confirm the thermostat is in heating mode, and keep supply vents and return-air grilles clear.\n\nA seasonal furnace tune-up is a chance to review equipment before heavier heating demand. Tell us about changes in airflow, noise or room temperature so we can explain the findings and any recommended next steps.\n\nExplore furnace tune-ups with Vero Mechanical.",
+      "path": "/service/heating/furnace-tune-up",
+      "photo": "furnace",
+      "source": "blog-guides.json: furnace-tune-up-calgary-winter, safe checks and professional maintenance; seo-pages.json: furnace-tune-up"
+    },
+    {
+      "id": 2,
+      "title": "Furnace running, but rooms still feel cold?",
+      "timing": "Early November — heating problems",
+      "service": "Furnace repair",
+      "body": "A furnace that runs without keeping rooms comfortable needs more than guesswork. Uneven heat can involve airflow, thermostat settings, ductwork or a furnace component.\n\nCheck that vents are not blocked, note which rooms are affected, and tell us when the problem started. If it continues, Vero Mechanical can assess the system and explain practical repair options for your Calgary home.\n\nLeave gas connections, internal electrical controls and furnace safety devices to a qualified professional. Learn more about furnace repair.",
+      "path": "/service/heating/furnace-repair",
+      "photo": "furnace",
+      "source": "seo-pages.json: Ranchlands uneven-heat section and furnace-repair; blog-guides.json: furnace-repair-or-replacement-calgary, qualified service"
+    },
+    {
+      "id": 3,
+      "title": "Repair or replace? Start with a diagnosis",
+      "timing": "Mid-November — informed heating decisions",
+      "service": "Furnace replacement",
+      "body": "A furnace problem does not automatically mean you need a new system. An isolated fault may be repairable, while frequent breakdowns or a major component failure can make replacement worth discussing.\n\nAsk what failed, what the proposed work addresses, and whether other concerns were found. The decision should consider equipment condition, your home's comfort needs and the complete scope—not age alone.\n\nVero Mechanical can explain the findings and help you compare furnace replacement options in Calgary.",
+      "path": "/service/heating/furnace-replacement",
+      "photo": "calgaryTeam",
+      "source": "blog-guides.json: furnace-repair-or-replacement-calgary, diagnosis and replacement considerations; seo-pages.json: furnace-replacement"
+    },
+    {
+      "id": 4,
+      "title": "Dry winter air? Consider balanced humidity",
+      "timing": "Late November — indoor comfort",
+      "service": "Humidifier installation",
+      "body": "Dry indoor air and static can make heating season uncomfortable. A whole-home humidifier may help, but the right choice depends on your HVAC system and your home's needs.\n\nMore moisture is not always better. Condensation on windows or cold surfaces can mean humidity is too high for the conditions. Controls and settings may need adjustment as outdoor temperatures change.\n\nVero Mechanical can help you understand compatibility, installation and ongoing care. Explore whole-home humidifier installation in Calgary.",
+      "path": "/service/air-quality/humidifier-installation",
+      "photo": "winterTeam",
+      "source": "blog-guides.json: whole-home-humidifier-calgary, comfort, compatibility and balanced humidity; seo-pages.json: humidifier-installation"
+    },
+    {
+      "id": 5,
+      "title": "Winter checks after snowfall",
+      "timing": "December — after snowfall, when relevant",
+      "service": "Furnace tune-up",
+      "body": "After snowfall, check accessible exterior furnace intake and exhaust areas from a safe position. Snow, ice, leaves or debris around these areas can affect high-efficiency furnace operation. Do not climb or dismantle venting.\n\nInside, keep storage and combustible materials away from the furnace. Test carbon monoxide alarms and follow their replacement instructions. If an alarm sounds or you suspect a gas leak, leave the home and follow local emergency guidance.\n\nFor seasonal equipment care, explore Vero Mechanical's Calgary furnace tune-ups.",
+      "path": "/service/heating/furnace-tune-up",
+      "photo": "winterTeam",
+      "source": "blog-guides.json: furnace-tune-up-calgary-winter, exterior checks and emergency guidance; seo-pages.json: Tuscany winter-vent section"
+    },
+    {
+      "id": 6,
+      "title": "Repeated shutdowns are a repair concern",
+      "timing": "Late December — active heating faults",
+      "service": "Furnace repair",
+      "body": "Is your furnace repeatedly shutting down, making an unfamiliar noise or producing no heat? Describe those symptoms when booking. A fault affecting operation needs a repair assessment, not just a routine maintenance appointment.\n\nNote when it started, whether it is constant or intermittent, and any display code you can see without opening the equipment. If you have no heat during cold weather, call for advice rather than waiting for an online message.\n\nVero Mechanical provides furnace diagnostics and repair guidance in Calgary. Learn more about the service.",
+      "path": "/service/heating/furnace-repair",
+      "photo": "furnace",
+      "source": "blog-guides.json: furnace-tune-up-calgary-winter, maintenance versus repair; furnace-repair-or-replacement-calgary, booking details and no-heat advice"
+    },
+    {
+      "id": 7,
+      "title": "A replacement furnace needs to fit your home",
+      "timing": "January — comparing replacement options",
+      "service": "Furnace replacement",
+      "body": "Comparing furnace replacement options this winter? Look beyond the equipment label. Sizing, ductwork, venting, controls and setup all matter to how the system fits your home.\n\nAsk what is included in the installation scope, how the furnace will be sized, and what maintenance and warranty terms apply to the proposed equipment. Clear answers help you compare options without making a rushed decision.\n\nVero Mechanical offers practical furnace replacement guidance for Calgary homeowners. Explore the service.",
+      "path": "/service/heating/furnace-replacement",
+      "photo": "calgaryTeam",
+      "source": "blog-guides.json: furnace-repair-or-replacement-calgary, system fit and questions to ask; seo-pages.json: furnace-replacement"
+    },
+    {
+      "id": 8,
+      "title": "Your humidifier needs winter care, too",
+      "timing": "Late January or February — midwinter care",
+      "service": "Humidifier installation",
+      "body": "Already have a whole-home humidifier? Winter comfort depends on care as well as settings. Follow the manufacturer's instructions for inspection, cleaning and replaceable components rather than simply turning the humidity up when the air feels dry.\n\nNotice condensation, a leak or a change in comfort? Share what you are seeing so the system and controls can be assessed. Humidifier and thermostat controls have different roles, and compatibility matters.\n\nIf you are considering a new whole-home humidifier, explore Vero Mechanical's Calgary installation service.",
+      "path": "/service/air-quality/humidifier-installation",
+      "photo": "winterTeam",
+      "source": "blog-guides.json: whole-home-humidifier-calgary, controls, care and booking details; seo-pages.json: humidifier-installation"
+    }
+  ]
+}
