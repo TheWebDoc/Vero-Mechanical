@@ -1,0 +1,284 @@
+{
+  "siteUrl": "https://veromechanical.ca",
+  "siteName": "Vero Mechanical",
+  "defaultImage": "/vero-mechanical-og.jpg",
+  "logo": "/vero-mechanical-logo.png",
+  "phone": "+1-403-828-4420",
+  "email": "Alvaro.hvacservices@gmail.com",
+  "areaServed": [
+    "Calgary, Alberta",
+    "Scenic Acres, Calgary, Alberta",
+    "Ranchlands, Calgary, Alberta",
+    "Tuscany, Calgary, Alberta",
+    "Northwest Calgary",
+    "Southwest Calgary"
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "kind": "home",
+      "title": "Furnace Repair & HVAC Calgary | Vero Mechanical",
+      "description": "Vero Mechanical provides furnace repair, heating and HVAC service for Calgary homes and businesses, including Scenic Acres, Ranchlands and Tuscany."
+    },
+    {
+      "path": "/service/heating",
+      "kind": "service",
+      "serviceType": "Heating and furnace services",
+      "title": "Furnace & Heating Services Calgary | Vero Mechanical",
+      "description": "Explore Calgary furnace installation, repair, tune-ups and heating products from Vero Mechanical. Get clear recommendations for your home or business."
+    },
+    {
+      "path": "/service/heating/furnace-installation",
+      "kind": "service",
+      "serviceType": "Furnace installation",
+      "title": "Furnace Installation Calgary | Vero Mechanical",
+      "description": "Plan a furnace installation in Calgary with practical equipment guidance, professional setup and clear recommendations from Vero Mechanical."
+    },
+    {
+      "path": "/service/heating/furnace-repair",
+      "kind": "service",
+      "serviceType": "Furnace repair",
+      "title": "Furnace Repair Calgary | Vero Mechanical",
+      "description": "Need furnace repair in Calgary? Vero Mechanical diagnoses heating problems and explains practical repair options for homes and businesses."
+    },
+    {
+      "path": "/service/heating/furnace-tune-up",
+      "kind": "service",
+      "serviceType": "Furnace tune-up",
+      "title": "Furnace Tune-Ups Calgary | Vero Mechanical",
+      "description": "Prepare your Calgary furnace for colder weather with a seasonal tune-up focused on safe operation, dependable heat and clear advice."
+    },
+    {
+      "path": "/service/heating/heating-products",
+      "kind": "service",
+      "serviceType": "Heating products",
+      "title": "Heating Products Calgary | Vero Mechanical",
+      "description": "Compare heating equipment for your Calgary home with practical guidance from Vero Mechanical on comfort, system fit and installation."
+    },
+    {
+      "path": "/service/air-conditioning",
+      "kind": "service",
+      "serviceType": "Air conditioning services",
+      "title": "Air Conditioning Services Calgary | Vero Mechanical",
+      "description": "Find Calgary air conditioning installation, repair, tune-ups and cooling products with straightforward service from Vero Mechanical."
+    },
+    {
+      "path": "/service/air-conditioning/air-conditioning-installations",
+      "kind": "service",
+      "serviceType": "Air conditioning installation",
+      "title": "AC Installation Calgary | Vero Mechanical",
+      "description": "Choose and install an air conditioning system for your Calgary home with sizing guidance and careful work from Vero Mechanical."
+    },
+    {
+      "path": "/service/air-conditioning/air-conditioning-repair",
+      "kind": "service",
+      "serviceType": "Air conditioning repair",
+      "title": "AC Repair Calgary | Vero Mechanical",
+      "description": "Get help with warm air, leaks, frozen coils or uneven cooling. Vero Mechanical provides air conditioning repair in Calgary."
+    },
+    {
+      "path": "/service/air-conditioning/air-conditioning-tune-ups",
+      "kind": "service",
+      "serviceType": "Air conditioner tune-up",
+      "title": "AC Tune-Ups Calgary | Vero Mechanical",
+      "description": "Prepare your cooling system for Calgary summer with an air conditioner tune-up from Vero Mechanical."
+    },
+    {
+      "path": "/service/air-conditioning/air-conditioning-products",
+      "kind": "service",
+      "serviceType": "Air conditioning products",
+      "title": "Air Conditioning Products Calgary | Vero Mechanical",
+      "description": "Explore cooling equipment for Calgary homes and get practical guidance from Vero Mechanical on choosing the right system."
+    },
+    {
+      "path": "/service/hot-water",
+      "kind": "service",
+      "serviceType": "Hot water services",
+      "title": "Hot Water Services Calgary | Vero Mechanical",
+      "description": "Get help with water heater installation, tankless systems, repairs and gas lines from Vero Mechanical in Calgary."
+    },
+    {
+      "path": "/service/hot-water/water-heater-installation",
+      "kind": "service",
+      "serviceType": "Water heater installation",
+      "title": "Water Heater Installation Calgary | Vero Mechanical",
+      "description": "Replace or install a water heater in Calgary with careful setup and clear equipment guidance from Vero Mechanical."
+    },
+    {
+      "path": "/service/hot-water/tankless-water-heater-services",
+      "kind": "service",
+      "serviceType": "Tankless water heater services",
+      "title": "Tankless Water Heater Service Calgary | Vero Mechanical",
+      "description": "Get installation and service for tankless water heaters in Calgary, with practical advice from Vero Mechanical."
+    },
+    {
+      "path": "/service/hot-water/hot-water-heater-repair",
+      "kind": "service",
+      "serviceType": "Hot water heater repair",
+      "title": "Water Heater Repair Calgary | Vero Mechanical",
+      "description": "Restore dependable hot water with water heater troubleshooting and repair from Vero Mechanical in Calgary."
+    },
+    {
+      "path": "/service/hot-water/gas-line-repair",
+      "kind": "service",
+      "serviceType": "Gas line repair",
+      "title": "Gas Line Repair Calgary | Vero Mechanical",
+      "description": "Contact Vero Mechanical for gas line repair in Calgary, with safety-focused service and clear communication."
+    },
+    {
+      "path": "/service/air-quality",
+      "kind": "service",
+      "serviceType": "Indoor air quality services",
+      "title": "Indoor Air Quality Calgary | Vero Mechanical",
+      "description": "Improve home comfort with Calgary ventilation, duct cleaning, humidifier, filter and thermostat services from Vero Mechanical."
+    },
+    {
+      "path": "/service/air-quality/housing-ventilation",
+      "kind": "service",
+      "serviceType": "Home ventilation",
+      "title": "Home Ventilation Calgary | Vero Mechanical",
+      "description": "Get practical help with home ventilation in Calgary to manage stale air, moisture and seasonal comfort."
+    },
+    {
+      "path": "/service/air-quality/duct-cleaning",
+      "kind": "service",
+      "serviceType": "Duct cleaning",
+      "title": "Duct Cleaning Calgary | Vero Mechanical",
+      "description": "Ask Vero Mechanical about professional duct cleaning in Calgary to remove accumulated dust and debris from your HVAC system."
+    },
+    {
+      "path": "/service/air-quality/humidifier-installation",
+      "kind": "service",
+      "serviceType": "Humidifier installation",
+      "title": "Humidifier Installation Calgary | Vero Mechanical",
+      "description": "Add balanced moisture to dry winter air with whole-home humidifier installation from Vero Mechanical in Calgary."
+    },
+    {
+      "path": "/service/air-quality/filter-upgrade",
+      "kind": "service",
+      "serviceType": "HVAC filter upgrades",
+      "title": "HVAC Filter Upgrades Calgary | Vero Mechanical",
+      "description": "Choose an HVAC filter upgrade for your Calgary home with guidance that considers filtration and system airflow."
+    },
+    {
+      "path": "/service/air-quality/thermostat-installation-and-repair",
+      "kind": "service",
+      "serviceType": "Thermostat installation and repair",
+      "title": "Thermostat Service Calgary | Vero Mechanical",
+      "description": "Get thermostat installation, setup and repair in Calgary for more reliable heating and cooling control."
+    },
+    {
+      "path": "/service/commercial-hvac",
+      "kind": "service",
+      "serviceType": "Commercial HVAC",
+      "title": "Commercial HVAC Calgary | Vero Mechanical",
+      "description": "Vero Mechanical provides commercial heating, cooling, ventilation and maintenance support for Calgary businesses and facilities."
+    },
+    {
+      "path": "/service-areas/scenic-acres",
+      "kind": "location",
+      "slug": "scenic-acres",
+      "areaName": "Scenic Acres",
+      "serviceType": "Furnace repair",
+      "title": "Furnace Repair in Scenic Acres, Calgary | Vero Mechanical",
+      "description": "Need furnace repair in Scenic Acres? Vero Mechanical diagnoses heating problems and explains practical repair options for Calgary homeowners.",
+      "heading": "Furnace repair in Scenic Acres",
+      "intro": "Vero Mechanical provides furnace repair support in Scenic Acres and Calgary’s northwest. If your system is blowing cool air, starting and stopping, or leaving rooms too cold, our team can assess the symptoms and explain repair options before work begins.",
+      "sections": [
+        {
+          "heading": "When to arrange a furnace assessment",
+          "body": "A furnace that will not start, cycles frequently, makes new noises, or heats rooms unevenly may need professional attention. Describe what changed and when it began; those details help the technician investigate the right causes."
+        },
+        {
+          "heading": "Simple checks before your appointment",
+          "body": "A few safe checks can help rule out basic airflow or thermostat issues. Do not remove furnace panels or attempt gas, electrical, combustion, or internal mechanical repairs.",
+          "bullets": [
+            "Confirm the thermostat is set to heat and has working batteries if applicable.",
+            "Check whether the air filter is visibly dirty and replace it according to the equipment guidance.",
+            "Make sure supply vents and return-air grilles are open and unobstructed.",
+            "Note any display codes, unusual sounds, or repeated shutdowns."
+          ]
+        },
+        {
+          "heading": "Repair, maintenance, or replacement",
+          "body": "The right option depends on the furnace’s condition, the fault found, and your comfort needs. Vero Mechanical can explain the findings and available next steps so Scenic Acres homeowners can make an informed decision."
+        }
+      ]
+    },
+    {
+      "path": "/service-areas/ranchlands",
+      "kind": "location",
+      "slug": "ranchlands",
+      "areaName": "Ranchlands",
+      "serviceType": "Furnace repair",
+      "title": "Furnace Repair in Ranchlands, Calgary | Vero Mechanical",
+      "description": "Looking for furnace repair in Ranchlands? Vero Mechanical helps Calgary homeowners investigate no-heat, airflow and cycling problems.",
+      "heading": "Furnace repair in Ranchlands",
+      "intro": "When a furnace struggles to keep your Ranchlands home comfortable, Vero Mechanical can help investigate the problem and explain practical options. We serve selected Northwest Calgary communities with heating repair, maintenance and installation support.",
+      "sections": [
+        {
+          "heading": "If the furnace runs but rooms stay cold",
+          "body": "Uneven heat can involve airflow, a thermostat setting, ductwork, or a furnace component. Check that vents are not blocked and note which rooms are affected. If the problem continues, a technician can assess the system rather than relying on guesswork."
+        },
+        {
+          "heading": "Furnace repair and seasonal maintenance",
+          "body": "Repair addresses a diagnosed fault; maintenance is intended to inspect and prepare equipment before heavy heating demand. If the furnace is making unfamiliar noises, shutting down repeatedly, or producing weak airflow, arrange an assessment before the issue worsens."
+        },
+        {
+          "heading": "What to share when booking",
+          "body": "Tell us whether the furnace is operating, what symptoms you have noticed, and whether the issue is constant or intermittent. If available, provide the make, model, and any error code. This helps the team prepare for your furnace service in Ranchlands."
+        }
+      ]
+    },
+    {
+      "path": "/service-areas/tuscany",
+      "kind": "location",
+      "slug": "tuscany",
+      "areaName": "Tuscany",
+      "serviceType": "Furnace repair",
+      "title": "Furnace Repair in Tuscany, Calgary | Vero Mechanical",
+      "description": "Need furnace repair in Tuscany? Vero Mechanical provides Calgary heating diagnostics, repair guidance and installation support.",
+      "heading": "Furnace repair in Tuscany",
+      "intro": "Vero Mechanical supports homeowners in Tuscany with furnace diagnostics, repair and heating-system guidance. If you notice a change in heat, airflow, noise, or how often the furnace starts, contact our team for a clear next step.",
+      "sections": [
+        {
+          "heading": "Furnace concerns to take seriously",
+          "body": "No heat, repeated shutdowns, unusual electrical or burning smells, and carbon monoxide alarms need prompt attention. If a carbon monoxide alarm sounds, leave the home and follow local emergency guidance. Do not operate a furnace that appears unsafe."
+        },
+        {
+          "heading": "Keep furnace vents clear in winter",
+          "body": "High-efficiency furnaces use exterior intake and exhaust terminations. Keep snow, ice, leaves, and other debris away from these areas when it is safe to do so. A blocked termination can affect operation; do not climb or dismantle venting to clear it."
+        },
+        {
+          "heading": "Get clear repair or replacement advice",
+          "body": "A repair may be appropriate for an isolated fault, while an aging system with repeated problems may warrant discussing replacement. Vero Mechanical explains the assessment and available options for Tuscany homeowners before work proceeds."
+        }
+      ]
+    },
+    {
+      "path": "/blog",
+      "kind": "blog",
+      "title": "Calgary HVAC Tips & Home Heating Advice | Vero Mechanical",
+      "description": "Read practical Calgary HVAC advice from Vero Mechanical on furnace repair, winter preparation, air conditioning and indoor air quality."
+    },
+    {
+      "path": "/blog/furnace-repair-calgary",
+      "kind": "article",
+      "title": "Furnace Repair Calgary: Winter Guide | Vero Mechanical",
+      "description": "Learn how to prepare your Calgary home for winter, spot common furnace problems, and know when to call Vero Mechanical for professional furnace repair.",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "path": "/contact",
+      "kind": "contact",
+      "title": "Contact Vero Mechanical | Calgary HVAC Help",
+      "description": "Contact Vero Mechanical for Calgary furnace repair, HVAC service, estimates and emergency heating or cooling support."
+    },
+    {
+      "path": "/reviews",
+      "kind": "reviews",
+      "title": "Vero Mechanical Reviews | Calgary HVAC Service",
+      "description": "Read customer feedback about Vero Mechanical’s heating, cooling and mechanical services in Calgary."
+    }
+  ]
+}
