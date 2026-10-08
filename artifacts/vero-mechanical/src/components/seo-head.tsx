@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "wouter";
 import seo from "@/lib/seo-pages.json";
+import headings from "@/lib/seo-headings.json";
 
 function setMeta(attribute: "name" | "property", key: string, content: string) {
   let tag = document.head.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`);
@@ -63,7 +64,7 @@ export function SeoHead() {
     ];
     if (page?.kind === "article") graph.push({
       "@type": "BlogPosting",
-      headline: page.heading ?? page.title,
+      headline: (headings as Record<string, string>)[path] ?? page.heading ?? page.title,
       description,
       mainEntityOfPage: canonical,
       image: `${seo.siteUrl}${seo.defaultImage}`,
@@ -88,7 +89,7 @@ export function SeoHead() {
       document.head.appendChild(schema);
     }
     schema.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
-  }, [title, description, canonical, page]);
+  }, [title, description, canonical, page, path]);
 
   return null;
 }

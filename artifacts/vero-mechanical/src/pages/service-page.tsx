@@ -3,6 +3,7 @@ import { Link, useParams } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SeoHead } from "@/components/seo-head";
+import { PageHeading, SeoContent } from "@/components/seo-content";
 import NotFound from "@/pages/not-found";
 import acRepairPhoto from "@/assets/ac-repair.webp";
 import furnaceMaintenancePhoto from "@/assets/furnace-maintenance.webp";
@@ -115,7 +116,7 @@ export function ServicePage() {
               <Link href={`/service/${categoryKey}`} className="mb-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-secondary hover:text-white">
                 {category.eyebrow}
               </Link>
-              <h1 className="max-w-3xl text-4xl font-bold leading-tight md:text-6xl">{title}</h1>
+              <PageHeading fallback={title} className="max-w-3xl text-4xl font-bold leading-tight md:text-6xl" />
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">{description}</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href="#contact" className="inline-flex h-14 items-center justify-center rounded-full bg-secondary px-7 font-bold text-primary">
@@ -173,6 +174,7 @@ export function ServicePage() {
                   <p className="mt-4 max-w-2xl leading-relaxed text-white/75">We begin by understanding the symptoms, the age of your equipment, and what matters most to you. Then we explain the options in plain language so you can make a confident decision.</p>
                 </div>
               )}
+              <div className="mt-12 border-t border-border pt-10"><SeoContent /></div>
             </div>
             <div className="space-y-6">
               {serviceImage && (

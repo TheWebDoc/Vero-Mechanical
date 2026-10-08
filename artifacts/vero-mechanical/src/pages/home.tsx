@@ -8,6 +8,7 @@ import { Testimonials } from "@/components/testimonials";
 import { Footer } from "@/components/footer";
 import { CTASection } from "@/components/cta-section";
 import { SeoHead } from "@/components/seo-head";
+import { SeoContent } from "@/components/seo-content";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <section className="py-16 md:py-20"><div className="container mx-auto px-4 md:px-6"><SeoContent /></div></section>
         <ServiceArea />
         <Services />
         <EmergencyBanner />

@@ -1,1 +1,1 @@
-- [Netlify SEO constraints](netlify-seo.md) — keep static ZIP deployment and distinguish route metadata generation from full content prerendering.
+- [Netlify SEO constraints](netlify-seo.md) — keep static ZIP deployment and render full page content at build time for crawlers.

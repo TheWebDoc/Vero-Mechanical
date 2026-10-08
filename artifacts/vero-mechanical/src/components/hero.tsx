@@ -52,7 +52,7 @@ export function Hero() {
             </div>
             
             <h1 className="hero-copy-shadow max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl">
-              Professional <span className="text-secondary">Mechanical Services</span>
+              Calgary Furnace Repair and <span className="text-secondary">HVAC Services</span>
             </h1>
             
             <p className="hero-copy-shadow mb-10 max-w-2xl text-lg font-light leading-relaxed text-white md:text-xl">

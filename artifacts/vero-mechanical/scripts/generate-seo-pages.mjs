@@ -1,10 +1,13 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createServer } from "vite";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const output = path.join(root, "dist/public");
 const seo = JSON.parse(await readFile(path.join(root, "src/lib/seo-pages.json"), "utf8"));
+const headings = JSON.parse(await readFile(path.join(root, "src/lib/seo-headings.json"), "utf8"));
+const manifest = JSON.parse(await readFile(path.join(output, ".vite/manifest.json"), "utf8"));
 const template = await readFile(path.join(output, "index.html"), "utf8");
 const escape = (value) => String(value).replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 const absolute = (value) => new URL(value, `${seo.siteUrl}/`).href;
@@ -31,10 +34,25 @@ const business = {
   areaServed: seo.areaServed.map((name) => ({ "@type": "Place", name })),
 };
 
+const previousNodeEnv = process.env.NODE_ENV;
+process.env.NODE_ENV = "production";
+const server = await createServer({
+  configFile: path.join(root, "vite.config.ts"),
+  mode: "production",
+  server: { middlewareMode: true, hmr: false },
+});
+try {
+const { renderPage } = await server.ssrLoadModule("/src/entry-server.tsx");
 for (const page of seo.pages) {
   if (!page.path.startsWith("/") || page.path.includes("..")) throw new Error(`Invalid SEO route: ${page.path}`);
   const url = pageUrl(page);
   let html = setTag(template, /<title>[\s\S]*?<\/title>/i, `<title>${escape(page.title)}</title>`);
+  let body = renderPage(page.path);
+  for (const entry of Object.values(manifest)) {
+    if (entry.src && entry.file) body = body.replaceAll(`/${entry.src}`, `${process.env.BASE_PATH}${entry.file}`);
+  }
+  if (body.includes("/src/assets/")) throw new Error(`Unresolved prerendered image on ${page.path}`);
+  html = html.replace('<div id="root"></div>', () => `<div id="root">${body}</div>`);
   html = setTag(html, /<link\s+rel=["']canonical["'][^>]*>/i, `<link rel="canonical" href="${escape(url)}" />`);
   for (const [attribute, key, value] of [
     ["name", "description", page.description],
@@ -54,7 +72,7 @@ for (const page of seo.pages) {
   const graph = [business, { "@type": "WebSite", "@id": `${seo.siteUrl}/#website`, name: seo.siteName, url: `${seo.siteUrl}/` }];
   if (page.kind === "article") graph.push({
     "@type": "BlogPosting",
-    headline: page.heading ?? page.title,
+    headline: headings[page.path] ?? page.heading ?? page.title,
     description: page.description,
     mainEntityOfPage: url,
     image: absolute(seo.defaultImage),
@@ -77,7 +95,12 @@ for (const page of seo.pages) {
   await mkdir(path.dirname(destination), { recursive: true });
   await writeFile(destination, html);
 }
+} finally {
+  await server.close();
+  if (previousNodeEnv === undefined) delete process.env.NODE_ENV;
+  else process.env.NODE_ENV = previousNodeEnv;
+}
 
 const urls = seo.pages.map((page) => `  <url><loc>${escape(pageUrl(page))}</loc></url>`).join("\n");
 await writeFile(path.join(output, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
-console.log(`Generated static SEO metadata and sitemap for ${seo.pages.length} routes.`);
+console.log(`Prerendered full page content, SEO metadata and sitemap for ${seo.pages.length} routes.`);

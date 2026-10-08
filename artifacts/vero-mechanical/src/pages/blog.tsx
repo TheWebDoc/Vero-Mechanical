@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SeoHead } from "@/components/seo-head";
+import { PageHeading, SeoContent } from "@/components/seo-content";
 import guides from "@/lib/blog-guides.json";
 
 const posts = [
@@ -28,16 +29,17 @@ export default function Blog() {
           <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-secondary/20 blur-3xl" />
           <div className="container relative mx-auto px-4 md:px-6">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-secondary">The Vero Journal</p>
-            <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl">Calgary HVAC advice for a more comfortable home.</h1>
+            <PageHeading fallback="Calgary HVAC Tips and Home Heating Advice" className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl" />
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">Straightforward advice from the Vero Mechanical team on heating, cooling, hot water, and indoor air quality in Calgary.</p>
           </div>
         </section>
 
         <section className="py-20 md:py-28">
           <div className="container mx-auto px-4 md:px-6">
+            <div className="mb-14"><SeoContent /></div>
             <div className="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end">
               <div>
-                <p className="text-sm font-bold uppercase tracking-[0.18em] text-destructive">Latest articles</p>
+                <p className="text-sm font-bold uppercase tracking-[0.18em] text-destructive">Featured Calgary guides</p>
                 <h2 className="mt-3 text-3xl font-bold text-foreground md:text-5xl">Know more. Worry less.</h2>
               </div>
               <p className="max-w-md text-muted-foreground">Explore winter readiness, repair decisions, and practical home comfort advice.</p>

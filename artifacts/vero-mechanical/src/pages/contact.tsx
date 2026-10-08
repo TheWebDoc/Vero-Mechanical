@@ -6,6 +6,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { submitNetlifyForm } from "@/lib/netlify-form";
 import { SeoHead } from "@/components/seo-head";
+import { PageHeading, SeoContent } from "@/components/seo-content";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -35,7 +36,7 @@ export default function Contact() {
           <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-secondary/20 blur-3xl" />
           <div className="container relative mx-auto px-4 md:px-6">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-secondary">Contact Vero Mechanical</p>
-            <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl">Contact Vero Mechanical for Calgary HVAC service.</h1>
+            <PageHeading fallback="Contact Vero Mechanical for Calgary HVAC Service" className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl" />
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">Tell us what is happening and our team will help you find the right next step for your home or business.</p>
           </div>
         </section>
@@ -60,9 +61,10 @@ export default function Contact() {
                 <p className="font-bold text-foreground">Emergency heating or cooling issue?</p>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Call us directly for the fastest response. We are available 24/7 across Calgary and the surrounding area.</p>
               </div>
+              <div className="mt-12"><SeoContent /></div>
             </div>
 
-            <div className="rounded-3xl border border-border bg-white p-6 shadow-xl md:p-8">
+            <div id="service-request-form" className="scroll-mt-32 rounded-3xl border border-border bg-white p-6 shadow-xl md:p-8">
               {submitted ? (
                 <div className="py-10 text-center">
                   <CheckCircle2 className="mx-auto h-12 w-12 text-green-600" />
@@ -93,7 +95,7 @@ export default function Contact() {
                       <option value="" disabled>What can we help with?</option>
                       <option>Heating and furnace</option><option>Air conditioning</option><option>Hot water</option><option>Indoor air quality</option><option>Commercial HVAC</option><option>Emergency service</option>
                     </select>
-                    <textarea name="message" placeholder="Tell us a little about what you need..." aria-label="Tell us a little about what you need" rows={5} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
+                    <textarea name="message" placeholder="Describe the issue, equipment and preferred timing. For a business, include the building type." aria-label="Service details and preferred timing" rows={5} className="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-secondary/40" />
                     <Button type="submit" size="lg" disabled={submitting} className="h-12 w-full rounded-xl font-bold">{submitting ? "Sending message..." : "Send message"} <Send className="ml-2 h-4 w-4" /></Button>
                     {submitError && <p role="alert" className="text-sm font-medium text-destructive">We couldn’t send your message. Please call (403) 828-4420 or email the Vero team directly.</p>}
                   </form>

@@ -7,7 +7,7 @@ Keep the existing static Netlify deployment workflow rather than migrating the w
 
 **Why:** The user deploys the compiled website by uploading a ZIP to Netlify. SEO work should not silently require different hosting.
 
-**How to apply:** Ensure new public routes receive deployable HTML metadata and sitemap coverage, and update head tags during client-side navigation. Route-specific metadata shells are not full content prerendering; do not describe them as server-rendered pages.
+**How to apply:** Generate full page content, correct headings, metadata and sitemap coverage at build time, while updating head tags during client-side navigation. Head-only HTML shells leave crawlers dependent on JavaScript; build-time rendering preserves the static Netlify workflow without requiring a runtime server.
 
 Do not publish the business owner's private home address in website content or structured data.
 

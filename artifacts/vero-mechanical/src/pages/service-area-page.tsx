@@ -3,6 +3,7 @@ import { Link, useParams } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SeoHead } from "@/components/seo-head";
+import { PageHeading, SeoContent } from "@/components/seo-content";
 import seo from "@/lib/seo-pages.json";
 import NotFound from "@/pages/not-found";
 
@@ -37,7 +38,7 @@ export default function ServiceAreaPage() {
               <span aria-current="page">{page.areaName}</span>
             </nav>
             <p className="text-sm font-bold uppercase tracking-[0.18em] text-secondary">Northwest Calgary heating service</p>
-            <h1 className="mt-4 max-w-4xl text-4xl font-bold leading-tight md:text-6xl">{page.heading}</h1>
+            <PageHeading fallback={page.heading} className="mt-4 max-w-4xl text-4xl font-bold leading-tight md:text-6xl" />
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/80">{page.intro}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a href="tel:+14038284420" className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-secondary px-6 font-bold text-primary"><Phone className="h-4 w-4" /> (403) 828-4420</a>
@@ -56,6 +57,7 @@ export default function ServiceAreaPage() {
                 </section>
               ))}
               <Link href="/service/heating/furnace-repair" className="inline-flex items-center gap-2 font-bold text-primary hover:text-destructive">Explore our Calgary furnace repair service <ArrowRight className="h-4 w-4" /></Link>
+              <SeoContent />
             </div>
             <aside className="self-start rounded-3xl bg-muted/60 p-7">
               <h2 className="text-2xl font-bold text-foreground">Heating help for your home</h2>

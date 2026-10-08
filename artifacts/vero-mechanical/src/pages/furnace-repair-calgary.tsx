@@ -4,6 +4,7 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import furnacePhoto from "@/assets/furnace-maintenance.webp";
 import { SeoHead } from "@/components/seo-head";
+import { PageHeading, SeoContent } from "@/components/seo-content";
 
 const warningSigns = [
   ["Cold rooms or uneven heating", "If one room is significantly colder than the rest of the house, check that supply vents are open and unobstructed. If the issue continues, the cause could involve the furnace, ductwork, thermostat settings, or airflow balance."],
@@ -40,7 +41,7 @@ export default function FurnaceRepairCalgary() {
               </Link>
               <div className="mt-10 max-w-4xl">
                 <p className="text-sm font-bold uppercase tracking-[0.2em] text-secondary">Heating • September 4, 2026 • 7 min read</p>
-                <h1 className="mt-5 text-4xl font-bold leading-tight md:text-6xl">Furnace Repair in Calgary: How to Prepare Your Home for Winter</h1>
+                <PageHeading fallback="Furnace Repair in Calgary: A Winter Homeowner Guide" className="mt-5 text-4xl font-bold leading-tight md:text-6xl" />
                 <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/80 md:text-xl">
                   Learn the warning signs of furnace trouble, simple pre-winter checks, and when it is time to contact a qualified heating professional.
                 </p>
@@ -124,6 +125,7 @@ export default function FurnaceRepairCalgary() {
                   For homeowners searching for furnace repair in Calgary, Vero Mechanical is a local point of contact for professional heating support. Do not wait for a minor issue to become a mid-winter emergency—schedule an assessment when you first notice a change in your furnace’s performance.
                 </p>
 
+                <div className="not-prose mt-12"><SeoContent /></div>
                 <div className="not-prose mt-12 rounded-3xl bg-primary p-7 text-white md:p-9">
                   <h2 className="text-2xl font-bold">Need furnace repair in Calgary?</h2>
                   <p className="mt-3 leading-relaxed text-white/75">Call Vero Mechanical for heating support or request a quote online.</p>

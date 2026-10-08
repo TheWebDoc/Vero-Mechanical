@@ -3,6 +3,7 @@ import { Link, useParams } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SeoHead } from "@/components/seo-head";
+import { PageHeading, SeoContent } from "@/components/seo-content";
 import guideData from "@/lib/blog-guides.json";
 import NotFound from "@/pages/not-found";
 
@@ -61,7 +62,7 @@ export default function BlogGuide() {
             <div className="container mx-auto px-4 md:px-6">
               <Link href="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-white/80 hover:text-secondary"><ArrowLeft className="h-4 w-4" /> Back to the Vero Journal</Link>
               <p className="mt-8 text-sm font-bold uppercase tracking-wider text-secondary">{guide.category} · {guide.date} · {guide.readTime}</p>
-              <h1 className="mt-5 max-w-4xl text-4xl font-bold leading-tight md:text-6xl">{guide.title}</h1>
+              <PageHeading fallback={guide.title} className="mt-5 max-w-4xl text-4xl font-bold leading-tight md:text-6xl" />
               <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/80">{guide.excerpt}</p>
             </div>
           </header>
@@ -80,6 +81,7 @@ export default function BlogGuide() {
                 </section>
               ))}
             </div>
+            <div className="mt-12 border-t border-border pt-10"><SeoContent /></div>
             <div className="mt-12 rounded-3xl bg-primary p-7 text-white md:p-9">
               <h2 className="text-2xl font-bold">Talk to Vero Mechanical about your home.</h2>
               <p className="mt-3 leading-relaxed text-white/80">Get a clear next step for your Calgary heating or indoor-air-quality needs.</p>
