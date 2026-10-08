@@ -22,10 +22,21 @@ type Guide = {
     intro?: string[];
     paragraphs: string[];
     bullets?: string[];
+    ordered?: boolean;
+    safetyNote?: string;
   }[];
 };
 
 const guides: Guide[] = guideData;
+
+function ArticleList({ items, ordered }: { items: string[]; ordered?: boolean }) {
+  const List = ordered ? "ol" : "ul";
+  return (
+    <List className={`mt-5 space-y-3 pl-6 text-muted-foreground ${ordered ? "list-decimal" : "list-disc"}`}>
+      {items.map((item) => <li key={item}>{item}</li>)}
+    </List>
+  );
+}
 
 function inlineText(text: string) {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
@@ -63,7 +74,8 @@ export default function BlogGuide() {
                     ? <h3 className="text-xl font-bold text-foreground md:text-2xl">{section.heading}</h3>
                     : <h2 className="text-2xl font-bold text-foreground md:text-3xl">{section.heading}</h2>}
                   {section.intro?.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-muted-foreground">{inlineText(paragraph)}</p>)}
-                  {section.bullets && <ul className="mt-5 list-disc space-y-3 pl-6 text-muted-foreground">{section.bullets.map((item) => <li key={item}>{item}</li>)}</ul>}
+                  {section.safetyNote && <p role="note" className="mt-5 rounded-xl border-l-4 border-destructive bg-muted/60 p-5 font-medium leading-relaxed text-foreground">{section.safetyNote}</p>}
+                  {section.bullets && <ArticleList items={section.bullets} ordered={section.ordered} />}
                   {section.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-muted-foreground">{inlineText(paragraph)}</p>)}
                 </section>
               ))}
