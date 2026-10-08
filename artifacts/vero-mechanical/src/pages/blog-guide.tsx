@@ -3,8 +3,37 @@ import { Link, useParams } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { SeoHead } from "@/components/seo-head";
-import guides from "@/lib/blog-guides.json";
+import guideData from "@/lib/blog-guides.json";
 import NotFound from "@/pages/not-found";
+
+type Guide = {
+  slug: string;
+  title: string;
+  category: string;
+  date: string;
+  readTime: string;
+  excerpt: string;
+  relatedPath: string;
+  relatedLabel: string;
+  introduction?: string[];
+  sections: {
+    heading: string;
+    level?: number;
+    intro?: string[];
+    paragraphs: string[];
+    bullets?: string[];
+  }[];
+};
+
+const guides: Guide[] = guideData;
+
+function inlineText(text: string) {
+  return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**")
+      ? <strong key={index} className="font-semibold text-foreground">{part.slice(2, -2)}</strong>
+      : part
+  );
+}
 
 export default function BlogGuide() {
   const { slug } = useParams<{ slug: string }>();
@@ -26,12 +55,16 @@ export default function BlogGuide() {
             </div>
           </header>
           <div className="container mx-auto max-w-4xl px-4 py-16 md:px-6 md:py-24">
+            {guide.introduction && <div className="mb-10 space-y-4">{guide.introduction.map((paragraph) => <p key={paragraph} className="leading-relaxed text-muted-foreground">{inlineText(paragraph)}</p>)}</div>}
             <div className="space-y-10">
               {guide.sections.map((section) => (
                 <section key={section.heading}>
-                  <h2 className="text-2xl font-bold text-foreground md:text-3xl">{section.heading}</h2>
+                  {section.level === 3
+                    ? <h3 className="text-xl font-bold text-foreground md:text-2xl">{section.heading}</h3>
+                    : <h2 className="text-2xl font-bold text-foreground md:text-3xl">{section.heading}</h2>}
+                  {section.intro?.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-muted-foreground">{inlineText(paragraph)}</p>)}
                   {section.bullets && <ul className="mt-5 list-disc space-y-3 pl-6 text-muted-foreground">{section.bullets.map((item) => <li key={item}>{item}</li>)}</ul>}
-                  {section.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-muted-foreground">{paragraph}</p>)}
+                  {section.paragraphs.map((paragraph) => <p key={paragraph} className="mt-4 leading-relaxed text-muted-foreground">{inlineText(paragraph)}</p>)}
                 </section>
               ))}
             </div>

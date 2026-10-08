@@ -16,7 +16,7 @@ const posts = [
     href: "/blog/furnace-repair-calgary",
   },
   ...guides.map((guide) => ({ ...guide, accent: "from-primary to-[#29298c]", href: `/blog/${guide.slug}` })),
-];
+].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
 export default function Blog() {
   return (
