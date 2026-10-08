@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Star, ShieldCheck, Clock, MessageSquare, Send, CheckCircle2 } from "lucide-react";
-import heroBg from "@assets/portada9_1788319705499.jpg";
+import heroBg from "@/assets/vero-team.webp";
 import { motion } from "framer-motion";
 import { submitNetlifyForm } from "@/lib/netlify-form";
 
@@ -32,6 +32,9 @@ export function Hero() {
           src={heroBg} 
           alt="Vero Mechanical team in Calgary" 
           className="w-full h-full object-cover"
+          width="1600"
+          height="1067"
+          fetchPriority="high"
         />
       </div>
 

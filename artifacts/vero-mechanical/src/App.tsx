@@ -7,8 +7,10 @@ import Home from '@/pages/home';
 import { ServicePage } from '@/pages/service-page';
 import Blog from '@/pages/blog';
 import FurnaceRepairCalgary from '@/pages/furnace-repair-calgary';
+import BlogGuide from '@/pages/blog-guide';
 import Contact from '@/pages/contact';
 import Reviews from '@/pages/reviews';
+import ServiceAreaPage from '@/pages/service-area-page';
 import NotFound from '@/pages/not-found';
 import {
   Route,
@@ -28,8 +30,10 @@ function Router() {
         <Route path="/service/:category" component={ServicePage} />
         <Route path="/blog" component={Blog} />
         <Route path="/blog/furnace-repair-calgary" component={FurnaceRepairCalgary} />
+        <Route path="/blog/:slug" component={BlogGuide} />
         <Route path="/contact" component={Contact} />
         <Route path="/reviews" component={Reviews} />
+        <Route path="/service-areas/:area" component={ServiceAreaPage} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>

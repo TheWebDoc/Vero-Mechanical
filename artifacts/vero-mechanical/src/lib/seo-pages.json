@@ -42,6 +42,13 @@
       "description": "Need furnace repair in Calgary? Vero Mechanical diagnoses heating problems and explains practical repair options for homes and businesses."
     },
     {
+      "path": "/service/heating/furnace-replacement",
+      "kind": "service",
+      "serviceType": "Furnace replacement",
+      "title": "Furnace Replacement Calgary | Vero Mechanical",
+      "description": "Compare furnace replacement options in Calgary with clear guidance from Vero Mechanical on equipment condition, sizing and installation."
+    },
+    {
       "path": "/service/heating/furnace-tune-up",
       "kind": "service",
       "serviceType": "Furnace tune-up",
@@ -265,8 +272,33 @@
       "path": "/blog/furnace-repair-calgary",
       "kind": "article",
       "title": "Furnace Repair Calgary: Winter Guide | Vero Mechanical",
+      "heading": "Furnace Repair in Calgary: How to Prepare Your Home for Winter",
       "description": "Learn how to prepare your Calgary home for winter, spot common furnace problems, and know when to call Vero Mechanical for professional furnace repair.",
       "datePublished": "2026-09-04"
+    },
+    {
+      "path": "/blog/furnace-repair-or-replacement-calgary",
+      "kind": "article",
+      "title": "Furnace Repair or Replacement Calgary | Vero Mechanical",
+      "heading": "Furnace Repair or Replacement in Calgary: What to Consider",
+      "description": "Compare Calgary furnace repair and replacement considerations, including equipment condition, installation scope and questions to ask before deciding.",
+      "datePublished": "2026-10-07"
+    },
+    {
+      "path": "/blog/furnace-tune-up-calgary-winter",
+      "kind": "article",
+      "title": "Calgary Winter Furnace Tune-Up Guide | Vero Mechanical",
+      "heading": "Furnace Tune-Up Checklist for a Calgary Winter",
+      "description": "Prepare your Calgary furnace for winter with safe household checks and learn when to book maintenance or a professional repair assessment.",
+      "datePublished": "2026-10-07"
+    },
+    {
+      "path": "/blog/whole-home-humidifier-calgary",
+      "kind": "article",
+      "title": "Whole-Home Humidifiers Calgary | Vero Mechanical",
+      "heading": "Whole-Home Humidifiers for Calgary’s Dry Winter Air",
+      "description": "Learn about whole-home humidifier compatibility, humidity controls and ongoing care for Calgary homes before adding moisture during winter.",
+      "datePublished": "2026-10-07"
     },
     {
       "path": "/contact",

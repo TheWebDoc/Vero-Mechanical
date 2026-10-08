@@ -1,4 +1,6 @@
 import { Building2, CheckCircle2, Factory, Home, MapPin, PhoneCall, ShieldCheck } from "lucide-react";
+import { Link } from "wouter";
+import seo from "@/lib/seo-pages.json";
 
 const customerTypes = [
   {
@@ -34,6 +36,15 @@ export function ServiceArea() {
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">
               Vero Mechanical delivers HVAC, plumbing, piping, installation, maintenance, and repair across Calgary and the surrounding area. Whether you need a furnace repaired, new equipment installed, or dependable mechanical support for a commercial or industrial property, our team makes the next step clear.
             </p>
+            <div className="mt-8">
+              <h3 className="font-bold">Furnace repair in Northwest Calgary</h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/75">Explore heating support in the communities highlighted below. Contact us to confirm service availability for your address.</p>
+              <div className="mt-4 grid gap-3 sm:grid-cols-3">
+                {seo.pages.filter((page) => page.kind === "location").map((page) => (
+                  <Link key={page.path} href={page.path} className="rounded-xl border border-white/20 bg-white/10 p-4 text-sm font-semibold transition hover:bg-white/20">Furnace repair in {page.areaName}</Link>
+                ))}
+              </div>
+            </div>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {customerTypes.map((customer) => {
@@ -77,7 +88,7 @@ export function ServiceArea() {
               </a>
             </div>
             <p className="mt-4 text-xs leading-relaxed text-slate-500">
-              Serving Calgary and nearby communities, including Airdrie. Contact us to confirm availability for your address or project.
+              Serving Calgary and nearby communities, with a focus on selected Northwest and Southwest areas. Contact us to confirm availability for your address or project.
             </p>
           </div>
         </div>

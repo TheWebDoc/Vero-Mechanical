@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://veromechanical.ca/sitemap.xml

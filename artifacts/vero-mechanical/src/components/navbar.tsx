@@ -52,6 +52,7 @@ export function Navbar() {
                      <a href="/service/heating" onClick={() => setServicesOpen(false)} className="block py-1 text-sm font-bold text-primary hover:text-destructive">Heating overview</a>
                      <a href="/service/heating/furnace-installation" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace installation</a>
                      <a href="/service/heating/furnace-repair" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace repair</a>
+                     <a href="/service/heating/furnace-replacement" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace replacement</a>
                      <a href="/service/heating/furnace-tune-up" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Furnace tune-up</a>
                      <a href="/service/heating/heating-products" onClick={() => setServicesOpen(false)} className="block py-1 text-sm text-slate-600 hover:text-primary">Heating products</a>
                    </div>
@@ -127,6 +128,8 @@ export function Navbar() {
                  <a href="/service/air-conditioning" onClick={() => setMobileMenuOpen(false)} className="text-sm font-bold text-primary">Air conditioning</a>
                  <a href="/service/heating/furnace-installation" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace installation</a>
                  <a href="/service/air-conditioning/air-conditioning-installations" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">AC installation</a>
+                 <a href="/service/heating/furnace-replacement" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace replacement</a>
+                 <a href="/service/air-conditioning/air-conditioning-tune-ups" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">AC tune-ups</a>
                  <a href="/service/heating/furnace-repair" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace repair</a>
                  <a href="/service/air-conditioning/air-conditioning-repair" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">AC repair</a>
                  <a href="/service/heating/furnace-tune-up" onClick={() => setMobileMenuOpen(false)} className="text-sm text-slate-600">Furnace tune-up</a>

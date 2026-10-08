@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { submitNetlifyForm } from "@/lib/netlify-form";
+import { SeoHead } from "@/components/seo-head";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -27,13 +28,14 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-background font-sans">
+      <SeoHead />
       <Navbar />
       <main>
         <section className="relative overflow-hidden bg-primary pb-20 pt-40 text-white md:pb-28">
           <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-secondary/20 blur-3xl" />
           <div className="container relative mx-auto px-4 md:px-6">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-secondary">Contact Vero Mechanical</p>
-            <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl">Let’s get your comfort back on track.</h1>
+            <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight md:text-6xl">Contact Vero Mechanical for Calgary HVAC service.</h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">Tell us what is happening and our team will help you find the right next step for your home or business.</p>
           </div>
         </section>

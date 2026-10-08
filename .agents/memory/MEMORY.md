@@ -1,0 +1,1 @@
+- [Netlify SEO constraints](netlify-seo.md) — keep static ZIP deployment and distinguish route metadata generation from full content prerendering.

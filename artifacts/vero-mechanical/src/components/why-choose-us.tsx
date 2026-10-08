@@ -1,5 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
-import teamPhoto from "@assets/portada3_1788319691985.jpg";
+import teamPhoto from "@/assets/vero-service-team.webp";
 import { motion } from "framer-motion";
 
 const reasons = [
@@ -39,6 +39,10 @@ export function WhyChooseUs() {
                 src={teamPhoto} 
                 alt="Vero Mechanical team outdoors in Calgary" 
                 className="w-full h-full object-cover"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
             </div>

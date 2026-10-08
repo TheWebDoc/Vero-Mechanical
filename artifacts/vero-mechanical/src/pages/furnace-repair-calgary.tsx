@@ -1,12 +1,9 @@
-import { useEffect } from "react";
 import { ArrowLeft, ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Link } from "wouter";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import furnacePhoto from "@assets/furnace_maintainance_1788319746800.jpg";
-
-const metaDescription =
-  "Learn how to prepare your Calgary home for winter, spot common furnace problems, and know when to call Vero Mechanical for professional furnace repair.";
+import furnacePhoto from "@/assets/furnace-maintenance.webp";
+import { SeoHead } from "@/components/seo-head";
 
 const warningSigns = [
   ["Cold rooms or uneven heating", "If one room is significantly colder than the rest of the house, check that supply vents are open and unobstructed. If the issue continues, the cause could involve the furnace, ductwork, thermostat settings, or airflow balance."],
@@ -25,44 +22,16 @@ const checklist = [
   ["Test carbon monoxide alarms", "Test alarms regularly, replace batteries where applicable, and follow the manufacturer’s replacement schedule. If an alarm sounds, treat it as a potential emergency."],
 ];
 
-function updateMetaTag(selector: string, attribute: string, value: string) {
-  let element = document.head.querySelector<HTMLMetaElement>(selector);
-  if (!element) {
-    element = document.createElement("meta");
-    element.setAttribute(attribute, selector.includes("property=") ? selector.split('"')[1] : selector.split('"')[1]);
-    document.head.appendChild(element);
-  }
-  element.setAttribute("content", value);
-}
-
 export default function FurnaceRepairCalgary() {
-  useEffect(() => {
-    const previousTitle = document.title;
-    const canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    const previousCanonical = canonical?.getAttribute("href");
-    const articleUrl = "https://veromechanical.ca/blog/furnace-repair-calgary";
-
-    document.title = "Furnace Repair Calgary: Winter Preparation | Vero Mechanical";
-    if (canonical) canonical.setAttribute("href", articleUrl);
-    updateMetaTag('meta[name="description"]', "name", metaDescription);
-    updateMetaTag('meta[property="og:title"]', "property", "Furnace Repair Calgary: Winter Preparation | Vero Mechanical");
-    updateMetaTag('meta[property="og:description"]', "property", metaDescription);
-    updateMetaTag('meta[property="og:url"]', "property", articleUrl);
-
-    return () => {
-      document.title = previousTitle;
-      if (canonical && previousCanonical) canonical.setAttribute("href", previousCanonical);
-    };
-  }, []);
-
   return (
     <div className="min-h-screen bg-background font-sans">
+      <SeoHead />
       <Navbar />
       <main>
         <article>
           <header className="relative overflow-hidden bg-primary pb-16 pt-36 text-white md:pb-24 md:pt-44">
             <div className="absolute inset-0 opacity-20">
-              <img src={furnacePhoto} alt="" className="h-full w-full object-cover" />
+              <img src={furnacePhoto} alt="" width="1200" height="800" className="h-full w-full object-cover" />
             </div>
             <div className="absolute inset-0 bg-primary/80" />
             <div className="container relative mx-auto px-4 md:px-6">
@@ -81,7 +50,7 @@ export default function FurnaceRepairCalgary() {
 
           <div className="container mx-auto grid max-w-7xl gap-12 px-4 py-16 md:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16 lg:py-24">
             <div className="min-w-0">
-              <img src={furnacePhoto} alt="Vero Mechanical furnace maintenance and repair service" className="mb-12 aspect-[16/8] w-full rounded-3xl object-cover shadow-lg" />
+              <img src={furnacePhoto} alt="Vero Mechanical furnace maintenance and repair service" width="1200" height="800" loading="lazy" decoding="async" className="mb-12 aspect-[16/8] w-full rounded-3xl object-cover shadow-lg" />
 
               <div className="prose prose-slate max-w-none prose-headings:font-bold prose-headings:text-foreground prose-p:text-muted-foreground prose-p:leading-relaxed prose-li:text-muted-foreground prose-strong:text-foreground">
                 <p className="lead text-xl">
