@@ -20,3 +20,9 @@ When a user-supplied full article supersedes an earlier short agent-written draf
 **Why:** This preserves existing links and avoids splitting the same search intent across duplicate articles.
 
 **How to apply:** Compare topic and intent first. This does not apply when the user explicitly wants a separate article or the new article has a distinct purpose.
+
+Confirm additional blog drafts before turning meeting notes into new website articles.
+
+**Why:** A previous SEO pass treated a monthly content target as approval to write extra posts, creating overlap with the user's supplied articles. The user chose to remove those extra overlapping drafts.
+
+**How to apply:** Distinguish a content strategy or publishing target from approval of specific article topics; do not add competing short versions of supplied content.

@@ -14,6 +14,7 @@ import ServiceAreaPage from '@/pages/service-area-page';
 import NotFound from '@/pages/not-found';
 import {
   Route,
+  Redirect,
   Switch,
   useLocation,
   Router as WouterRouter,
@@ -30,6 +31,12 @@ function Router() {
         <Route path="/service/:category" component={ServicePage} />
         <Route path="/blog" component={Blog} />
         <Route path="/blog/furnace-repair-calgary" component={FurnaceRepairCalgary} />
+        <Route path="/blog/furnace-tune-up-calgary-winter">
+          <Redirect to="/blog/furnace-maintenance-calgary" replace />
+        </Route>
+        <Route path="/blog/whole-home-humidifier-calgary">
+          <Redirect to="/blog/humidifiers-calgary" replace />
+        </Route>
         <Route path="/blog/:slug" component={BlogGuide} />
         <Route path="/contact" component={Contact} />
         <Route path="/reviews" component={Reviews} />
