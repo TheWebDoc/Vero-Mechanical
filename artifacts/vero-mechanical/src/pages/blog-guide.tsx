@@ -34,7 +34,7 @@ function ArticleList({ items, ordered }: { items: string[]; ordered?: boolean })
   const List = ordered ? "ol" : "ul";
   return (
     <List className={`mt-5 space-y-3 pl-6 text-muted-foreground ${ordered ? "list-decimal" : "list-disc"}`}>
-      {items.map((item) => <li key={item}>{item}</li>)}
+      {items.map((item) => <li key={item}>{inlineText(item)}</li>)}
     </List>
   );
 }
