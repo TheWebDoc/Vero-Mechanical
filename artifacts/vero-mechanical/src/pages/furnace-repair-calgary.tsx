@@ -31,9 +31,7 @@ export default function FurnaceRepairCalgary() {
       <main>
         <article>
           <header className="relative overflow-hidden bg-primary pb-16 pt-36 text-white md:pb-24 md:pt-44">
-            <div className="absolute inset-0 opacity-20">
-              <img src={furnacePhoto} alt="" width="1200" height="800" className="h-full w-full object-cover" />
-            </div>
+            <div aria-hidden="true" className="absolute inset-0 bg-cover bg-center opacity-20" style={{ backgroundImage: `url(${furnacePhoto})` }} />
             <div className="absolute inset-0 bg-primary/80" />
             <div className="container relative mx-auto px-4 md:px-6">
               <Link href="/blog" className="inline-flex items-center gap-2 text-sm font-bold text-white/75 transition-colors hover:text-secondary">
@@ -51,7 +49,7 @@ export default function FurnaceRepairCalgary() {
 
           <div className="container mx-auto grid max-w-7xl gap-12 px-4 py-16 md:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16 lg:py-24">
             <div className="min-w-0">
-              <img src={furnacePhoto} alt="Vero Mechanical furnace maintenance and repair service" width="1200" height="800" loading="lazy" decoding="async" className="mb-12 aspect-[16/8] w-full rounded-3xl object-cover shadow-lg" />
+              <img src={furnacePhoto} alt="Heating technician inspecting components inside an open furnace." width="1200" height="800" loading="lazy" decoding="async" className="mb-12 aspect-[16/8] w-full rounded-3xl object-cover shadow-lg" />
 
               <div className="prose prose-slate max-w-none prose-headings:font-bold prose-headings:text-foreground prose-p:text-muted-foreground prose-p:leading-relaxed prose-li:text-muted-foreground prose-strong:text-foreground">
                 <p className="lead text-xl">

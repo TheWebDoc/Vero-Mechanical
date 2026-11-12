@@ -31,10 +31,10 @@ export function ServiceArea() {
               Calgary and surrounding communities
             </div>
             <h2 id="service-area-heading" className="text-3xl font-bold leading-tight md:text-5xl">
-              Mechanical expertise for homes, businesses, and industrial facilities.
+              Calgary HVAC service-area overview
             </h2>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">
-              Vero Mechanical delivers HVAC, plumbing, piping, installation, maintenance, and repair across Calgary and the surrounding area. Whether you need a furnace repaired, new equipment installed, or dependable mechanical support for a commercial or industrial property, our team makes the next step clear.
+              Vero Mechanical delivers HVAC, plumbing, piping, installation, maintenance, and repair across Calgary and the surrounding area, including Scenic Acres, Ranchlands and Tuscany in Northwest Calgary. Whether you need a furnace repaired, new equipment installed, or mechanical support for a commercial or industrial property, contact us to confirm service availability for your address.
             </p>
             <div className="mt-8">
               <h3 className="font-bold">Furnace repair in Northwest Calgary</h3>

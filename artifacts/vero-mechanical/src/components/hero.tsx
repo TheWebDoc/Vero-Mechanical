@@ -54,6 +54,9 @@ export function Hero() {
             <h1 className="hero-copy-shadow max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl">
               Calgary Furnace Repair and <span className="text-secondary">HVAC Services</span>
             </h1>
+            <a href="tel:+14038284420" className="mt-5 inline-flex rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white shadow-lg transition-colors hover:bg-primary/90">
+              No heat? Call 24/7: (403) 828-4420
+            </a>
             
             <p className="hero-copy-shadow mb-10 max-w-2xl text-lg font-light leading-relaxed text-white md:text-xl">
               Vero Mechanical provides HVAC, plumbing, piping, installation, maintenance, and repair for Calgary homeowners, commercial properties, and industrial customers.
