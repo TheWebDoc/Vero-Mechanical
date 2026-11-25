@@ -64,7 +64,7 @@ export function Hero() {
             
             <div className="mb-10 flex flex-col gap-4 sm:flex-row">
               <a href="#contact" className="inline-flex h-14 items-center justify-center rounded-full bg-secondary px-7 font-bold text-primary shadow-lg shadow-secondary/20 transition-transform hover:-translate-y-0.5">
-                Get Your Free Quote
+                Request Service or a Quote
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
               <a href="#services" className="inline-flex h-14 items-center justify-center rounded-full bg-primary px-7 font-bold text-white shadow-lg shadow-primary/25 transition-transform hover:-translate-y-0.5 hover:bg-primary/90">
